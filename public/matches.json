@@ -112,16 +112,11 @@
       "kickoff": "2026-11-29 20:00:00",
       "matchNo": "周日007",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 4.15,
         "draw": 3.65,
         "lose": 1.6
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -156,11 +151,6 @@
         "win": 4.22,
         "draw": 3.95,
         "lose": 1.54
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -192,9 +182,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.34,
+        "win": 2.56,
         "draw": 3.2,
-        "lose": 2.5
+        "lose": 2.29
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -263,11 +258,6 @@
         "win": 2.12,
         "draw": 3.35,
         "lose": 2.72
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -280,16 +270,11 @@
       "kickoff": "2026-11-30 00:30:00",
       "matchNo": "周日017",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 1.86,
         "draw": 3.4,
         "lose": 3.25
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -596,11 +581,6 @@
         "win": 1.98,
         "draw": 3.35,
         "lose": 2.98
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -635,11 +615,6 @@
         "win": 2.12,
         "draw": 3.55,
         "lose": 2.6
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -671,9 +646,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 5,
-        "draw": 4.25,
-        "lose": 1.42
+        "win": 5.45,
+        "draw": 4.42,
+        "lose": 1.37
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -742,11 +722,6 @@
         "win": 2.25,
         "draw": 4.25,
         "lose": 2.18
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -764,11 +739,6 @@
         "win": 4.35,
         "draw": 4,
         "lose": 1.52
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -786,11 +756,6 @@
         "win": 3.8,
         "draw": 3.56,
         "lose": 1.68
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -998,5 +963,5 @@
       }
     }
   ],
-  "fetchedAt": 1795921259090
+  "fetchedAt": 1795921540199
 }
