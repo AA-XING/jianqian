@@ -1,28 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043181-had",
-      "groupId": "2043181",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "浦项制铁 vs 上海海港",
-      "league": "亚冠精英",
-      "kickoff": "2026-12-01 18:00:00",
-      "matchNo": "周二001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.22,
-        "draw": 3.62,
-        "lose": 1.81
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
       "id": "2043182-had",
       "groupId": "2043182",
       "poolType": "had",
@@ -34,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.38,
+        "win": 1.36,
         "draw": 4.6,
-        "lose": 5.06
+        "lose": 5.35
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -51,9 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.3,
-        "draw": 4.85,
-        "lose": 6.1
+        "win": 1.28,
+        "draw": 4.9,
+        "lose": 6.5
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -68,9 +56,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.32,
-        "draw": 4,
-        "lose": 1.52
+        "win": 4.4,
+        "draw": 4.08,
+        "lose": 1.5
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -292,11 +285,6 @@
         "win": 2.17,
         "draw": 3.5,
         "lose": 2.55
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -317,28 +305,6 @@
       }
     },
     {
-      "id": "2043181-hhad",
-      "groupId": "2043181",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "浦项制铁 vs 上海海港",
-      "league": "亚冠精英",
-      "kickoff": "2026-12-01 18:00:00",
-      "matchNo": "周二001",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.74,
-        "draw": 3.65,
-        "lose": 3.45
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
-      }
-    },
-    {
       "id": "2043182-hhad",
       "groupId": "2043182",
       "poolType": "hhad",
@@ -350,9 +316,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.2,
-        "draw": 3.5,
-        "lose": 2.51
+        "win": 2.18,
+        "draw": 3.45,
+        "lose": 2.56
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -367,9 +338,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.03,
+        "win": 1.96,
         "draw": 3.5,
-        "lose": 2.77
+        "lose": 2.91
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -384,9 +360,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.1,
-        "draw": 3.65,
-        "lose": 2.57
+        "win": 2.15,
+        "draw": 3.6,
+        "lose": 2.52
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -435,14 +416,14 @@
       "goalLine": -2,
       "bettingSingle": false,
       "odds": {
-        "win": 2.47,
-        "draw": 3.55,
+        "win": 2.52,
+        "draw": 3.45,
         "lose": 2.21
       },
       "trend": {
-        "win": "down",
+        "win": "up",
         "draw": "down",
-        "lose": "up"
+        "lose": null
       }
     },
     {
@@ -613,11 +594,6 @@
         "win": 4.3,
         "draw": 4.1,
         "lose": 1.51
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -638,5 +614,5 @@
       }
     }
   ],
-  "fetchedAt": 1796112320430
+  "fetchedAt": 1796119525660
 }
