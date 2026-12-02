@@ -15,11 +15,6 @@
         "win": 2.08,
         "draw": 3.34,
         "lose": 2.78
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -54,11 +49,6 @@
         "win": 1.17,
         "draw": 5.4,
         "lose": 10
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -76,11 +66,6 @@
         "win": 3.97,
         "draw": 3.3,
         "lose": 1.71
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -178,7 +163,7 @@
       "kickoff": "2026-12-03 04:15:00",
       "matchNo": "周三010",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 2.17,
         "draw": 3.5,
@@ -200,11 +185,40 @@
         "win": 1.25,
         "draw": 5.35,
         "lose": 6.55
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043199-had",
+      "groupId": "2043199",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "热刺 vs 富勒姆",
+      "league": "英超",
+      "kickoff": "2026-12-04 04:00:00",
+      "matchNo": "周四002",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.62,
+        "draw": 3.6,
+        "lose": 4.1
+      }
+    },
+    {
+      "id": "2043200-had",
+      "groupId": "2043200",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "尤文图斯 vs 萨索洛",
+      "league": "意大利杯",
+      "kickoff": "2026-12-04 04:00:00",
+      "matchNo": "周四003",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.24,
+        "draw": 5,
+        "lose": 7.5
       }
     },
     {
@@ -256,11 +270,6 @@
         "win": 1.63,
         "draw": 3.85,
         "lose": 3.75
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -278,11 +287,6 @@
         "win": 1.84,
         "draw": 3.4,
         "lose": 3.31
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -402,13 +406,42 @@
         "win": 1.8,
         "draw": 3.82,
         "lose": 3.1
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043199-hhad",
+      "groupId": "2043199",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "热刺 vs 富勒姆",
+      "league": "英超",
+      "kickoff": "2026-12-04 04:00:00",
+      "matchNo": "周四002",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.95,
+        "draw": 3.45,
+        "lose": 1.96
+      }
+    },
+    {
+      "id": "2043200-hhad",
+      "groupId": "2043200",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "尤文图斯 vs 萨索洛",
+      "league": "意大利杯",
+      "kickoff": "2026-12-04 04:00:00",
+      "matchNo": "周四003",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.79,
+        "draw": 3.75,
+        "lose": 3.18
       }
     }
   ],
-  "fetchedAt": 1796180442016
+  "fetchedAt": 1796180748310
 }
