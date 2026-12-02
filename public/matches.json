@@ -1,28 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043188-had",
-      "groupId": "2043188",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "全北现代 vs 大阪钢巴",
-      "league": "亚冠精英",
-      "kickoff": "2026-12-02 18:00:00",
-      "matchNo": "周三001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.2,
-        "draw": 3.23,
-        "lose": 2.67
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
-      }
-    },
-    {
       "id": "2043189-had",
       "groupId": "2043189",
       "poolType": "had",
@@ -37,11 +15,6 @@
         "win": 1.7,
         "draw": 4.15,
         "lose": 3.25
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -73,9 +46,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.58,
-        "draw": 3.28,
-        "lose": 1.8
+        "win": 3.5,
+        "draw": 3.25,
+        "lose": 1.83
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -110,11 +88,6 @@
         "win": 1.4,
         "draw": 4.3,
         "lose": 5.2
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -183,11 +156,6 @@
         "win": 2.08,
         "draw": 3.6,
         "lose": 2.63
-      },
-      "trend": {
-        "win": null,
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -202,9 +170,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.25,
-        "draw": 5.35,
-        "lose": 6.55
+        "win": 1.24,
+        "draw": 5.45,
+        "lose": 6.7
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -242,28 +215,6 @@
       }
     },
     {
-      "id": "2043188-hhad",
-      "groupId": "2043188",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "全北现代 vs 大阪钢巴",
-      "league": "亚冠精英",
-      "kickoff": "2026-12-02 18:00:00",
-      "matchNo": "周三001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.65,
-        "draw": 3.9,
-        "lose": 1.5
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
       "id": "2043189-hhad",
       "groupId": "2043189",
       "poolType": "hhad",
@@ -278,11 +229,6 @@
         "win": 2.97,
         "draw": 3.85,
         "lose": 1.84
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -314,9 +260,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.73,
-        "draw": 3.5,
-        "lose": 3.63
+        "win": 1.7,
+        "draw": 3.55,
+        "lose": 3.72
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -351,11 +302,6 @@
         "win": 2.34,
         "draw": 3.4,
         "lose": 2.39
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -373,11 +319,6 @@
         "win": 1.83,
         "draw": 3.6,
         "lose": 3.18
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -395,11 +336,6 @@
         "win": 3.42,
         "draw": 3.4,
         "lose": 1.81
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -415,8 +351,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.95,
-        "draw": 3.14,
-        "lose": 3.25
+        "draw": 3.1,
+        "lose": 3.3
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -434,11 +375,6 @@
         "win": 3.95,
         "draw": 4.08,
         "lose": 1.56
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -453,9 +389,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.82,
-        "draw": 3.71,
-        "lose": 3.12
+        "win": 1.87,
+        "draw": 3.5,
+        "lose": 3.15
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -493,5 +434,5 @@
       }
     }
   ],
-  "fetchedAt": 1796198711626
+  "fetchedAt": 1796205918218
 }
