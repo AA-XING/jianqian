@@ -12,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.62,
-        "draw": 3.6,
-        "lose": 4.1
+        "win": 1.59,
+        "draw": 3.55,
+        "lose": 4.38
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -29,9 +34,31 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.24,
-        "draw": 5,
-        "lose": 7.5
+        "win": 1.2,
+        "draw": 5.4,
+        "lose": 8.25
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
+      }
+    },
+    {
+      "id": "2043202-hhad",
+      "groupId": "2043202",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "阿德莱德 vs 巴吞联",
+      "league": "亚冠乙",
+      "kickoff": "2026-12-03 18:00:00",
+      "matchNo": "周四001",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.75,
+        "draw": 3.7,
+        "lose": 1.66
       }
     },
     {
@@ -46,9 +73,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.95,
-        "draw": 3.45,
-        "lose": 1.96
+        "win": 2.9,
+        "draw": 3.35,
+        "lose": 2.02
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -63,11 +95,33 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.79,
-        "draw": 3.75,
-        "lose": 3.18
+        "win": 1.74,
+        "draw": 3.6,
+        "lose": 3.48
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
+      }
+    },
+    {
+      "id": "2043201-hhad",
+      "groupId": "2043201",
+      "poolType": "hhad",
+      "poolLabel": "让-2",
+      "name": "阿贾克斯 vs 登博思",
+      "league": "荷兰杯",
+      "kickoff": "2026-12-04 04:00:00",
+      "matchNo": "周四004",
+      "goalLine": -2,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.7,
+        "draw": 4.5,
+        "lose": 3.05
       }
     }
   ],
-  "fetchedAt": 1796256021732
+  "fetchedAt": 1796266885772
 }
