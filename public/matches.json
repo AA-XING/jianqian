@@ -1,6 +1,23 @@
 {
   "matches": [
     {
+      "id": "2043202-had",
+      "groupId": "2043202",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "阿德莱德 vs 巴吞联",
+      "league": "亚冠乙",
+      "kickoff": "2026-12-03 18:00:00",
+      "matchNo": "周四001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.92,
+        "draw": 3.55,
+        "lose": 2.97
+      }
+    },
+    {
       "id": "2043199-had",
       "groupId": "2043199",
       "poolType": "had",
@@ -15,11 +32,6 @@
         "win": 1.59,
         "draw": 3.55,
         "lose": 4.38
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -37,11 +49,6 @@
         "win": 1.2,
         "draw": 5.4,
         "lose": 8.25
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -76,11 +83,6 @@
         "win": 2.9,
         "draw": 3.35,
         "lose": 2.02
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -98,11 +100,6 @@
         "win": 1.74,
         "draw": 3.6,
         "lose": 3.48
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -123,5 +120,5 @@
       }
     }
   ],
-  "fetchedAt": 1796266885772
+  "fetchedAt": 1796267130327
 }
