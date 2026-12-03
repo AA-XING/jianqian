@@ -1,28 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043202-had",
-      "groupId": "2043202",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "阿德莱德 vs 巴吞联",
-      "league": "亚冠乙",
-      "kickoff": "2026-12-03 18:00:00",
-      "matchNo": "周四001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.7,
-        "draw": 3.72,
-        "lose": 3.55
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043199-had",
       "groupId": "2043199",
       "poolType": "had",
@@ -54,11 +32,6 @@
         "win": 1.19,
         "draw": 5.5,
         "lose": 8.5
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -215,28 +188,6 @@
       }
     },
     {
-      "id": "2043202-hhad",
-      "groupId": "2043202",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "阿德莱德 vs 巴吞联",
-      "league": "亚冠乙",
-      "kickoff": "2026-12-03 18:00:00",
-      "matchNo": "周四001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.2,
-        "draw": 3.5,
-        "lose": 1.85
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043199-hhad",
       "groupId": "2043199",
       "poolType": "hhad",
@@ -248,9 +199,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.95,
-        "draw": 3.08,
+        "win": 3.03,
+        "draw": 3,
         "lose": 2.1
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -265,14 +221,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.74,
-        "draw": 3.52,
+        "win": 1.77,
+        "draw": 3.42,
         "lose": 3.56
       },
       "trend": {
-        "win": null,
+        "win": "up",
         "draw": "down",
-        "lose": "up"
+        "lose": null
       }
     },
     {
@@ -463,5 +419,5 @@
       }
     }
   ],
-  "fetchedAt": 1796285160463
+  "fetchedAt": 1796292328728
 }
