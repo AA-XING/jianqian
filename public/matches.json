@@ -1,50 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043199-had",
-      "groupId": "2043199",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "热刺 vs 富勒姆",
-      "league": "英超",
-      "kickoff": "2026-12-04 04:00:00",
-      "matchNo": "周四002",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.58,
-        "draw": 3.49,
-        "lose": 4.55
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043200-had",
-      "groupId": "2043200",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "尤文图斯 vs 萨索洛",
-      "league": "意大利杯",
-      "kickoff": "2026-12-04 04:00:00",
-      "matchNo": "周四003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.2,
-        "draw": 5.4,
-        "lose": 8.25
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
-      }
-    },
-    {
       "id": "2043233-had",
       "groupId": "2043233",
       "poolType": "had",
@@ -93,11 +49,6 @@
         "win": 3.32,
         "draw": 4.45,
         "lose": 1.63
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -200,77 +151,6 @@
         "win": 1.75,
         "draw": 3.18,
         "lose": 3.95
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043199-hhad",
-      "groupId": "2043199",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "热刺 vs 富勒姆",
-      "league": "英超",
-      "kickoff": "2026-12-04 04:00:00",
-      "matchNo": "周四002",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.16,
-        "draw": 3.1,
-        "lose": 2
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043200-hhad",
-      "groupId": "2043200",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "尤文图斯 vs 萨索洛",
-      "league": "意大利杯",
-      "kickoff": "2026-12-04 04:00:00",
-      "matchNo": "周四003",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.83,
-        "draw": 3.35,
-        "lose": 3.4
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043201-hhad",
-      "groupId": "2043201",
-      "poolType": "hhad",
-      "poolLabel": "让-2",
-      "name": "阿贾克斯 vs 登博思",
-      "league": "荷兰杯",
-      "kickoff": "2026-12-04 04:00:00",
-      "matchNo": "周四004",
-      "goalLine": -2,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.65,
-        "draw": 3.92,
-        "lose": 3.6
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -441,13 +321,8 @@
         "win": 3.56,
         "draw": 3.3,
         "lose": 1.8
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     }
   ],
-  "fetchedAt": 1796306715372
+  "fetchedAt": 1796342412233
 }
