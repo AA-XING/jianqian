@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043251-had",
-      "groupId": "2043251",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "西悉尼 vs 珀斯",
-      "league": "澳超",
-      "kickoff": "2026-12-05 16:40:00",
-      "matchNo": "周六004",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.33,
-        "draw": 4.75,
-        "lose": 5.7
-      }
-    },
-    {
       "id": "2043252-had",
       "groupId": "2043252",
       "poolType": "had",
@@ -49,11 +32,6 @@
         "win": 1.95,
         "draw": 3.5,
         "lose": 2.93
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -119,9 +97,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.2,
-        "draw": 3.05,
+        "win": 2.26,
+        "draw": 2.95,
         "lose": 2.8
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -136,9 +119,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.54,
-        "draw": 4.05,
-        "lose": 4.11
+        "win": 1.51,
+        "draw": 4.1,
+        "lose": 4.28
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -156,11 +144,6 @@
         "win": 1.29,
         "draw": 4.6,
         "lose": 6.8
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -229,11 +212,6 @@
         "win": 5.4,
         "draw": 5.1,
         "lose": 1.32
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -248,14 +226,14 @@
       "goalLine": 0,
       "bettingSingle": true,
       "odds": {
-        "win": 1.89,
-        "draw": 3.5,
-        "lose": 3.08
+        "win": 1.94,
+        "draw": 3.45,
+        "lose": 3
       },
       "trend": {
-        "win": null,
+        "win": "up",
         "draw": "down",
-        "lose": "up"
+        "lose": "down"
       }
     },
     {
@@ -304,14 +282,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.95,
-        "draw": 3.1,
-        "lose": 3.3
+        "win": 1.96,
+        "draw": 3.02,
+        "lose": 3.35
       },
       "trend": {
         "win": "up",
         "draw": "down",
-        "lose": "down"
+        "lose": "up"
       }
     },
     {
@@ -791,28 +769,6 @@
       }
     },
     {
-      "id": "2043251-hhad",
-      "groupId": "2043251",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "西悉尼 vs 珀斯",
-      "league": "澳超",
-      "kickoff": "2026-12-05 16:40:00",
-      "matchNo": "周六004",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.08,
-        "draw": 3.5,
-        "lose": 2.68
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
       "id": "2043252-hhad",
       "groupId": "2043252",
       "poolType": "hhad",
@@ -844,11 +800,6 @@
         "win": 4.25,
         "draw": 3.55,
         "lose": 1.61
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -866,11 +817,6 @@
         "win": 3.05,
         "draw": 3.82,
         "lose": 1.82
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -919,9 +865,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 5,
-        "draw": 3.66,
-        "lose": 1.5
+        "win": 5.35,
+        "draw": 3.8,
+        "lose": 1.45
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -937,8 +888,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 2.68,
-        "draw": 3.45,
-        "lose": 2.1
+        "draw": 3.4,
+        "lose": 2.12
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -956,11 +912,6 @@
         "win": 2,
         "draw": 3.55,
         "lose": 2.8
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -1046,11 +997,6 @@
         "win": 2.73,
         "draw": 3.85,
         "lose": 1.95
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -1065,9 +1011,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.52,
+        "win": 3.66,
         "draw": 3.9,
-        "lose": 1.67
+        "lose": 1.64
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -1119,11 +1070,6 @@
         "win": 4.15,
         "draw": 3.62,
         "lose": 1.61
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -1620,5 +1566,5 @@
       }
     }
   ],
-  "fetchedAt": 1796457956877
+  "fetchedAt": 1796465129208
 }
