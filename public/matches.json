@@ -69,6 +69,23 @@
       }
     },
     {
+      "id": "2043252-had",
+      "groupId": "2043252",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "切尔西 vs 利物浦",
+      "league": "英超",
+      "kickoff": "2026-12-05 20:30:00",
+      "matchNo": "周六005",
+      "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 2.9,
+        "draw": 3.65,
+        "lose": 1.92
+      }
+    },
+    {
       "id": "2043253-had",
       "groupId": "2043253",
       "poolType": "had",
@@ -171,6 +188,74 @@
       }
     },
     {
+      "id": "2043259-had",
+      "groupId": "2043259",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "利兹联 vs 伊普斯",
+      "league": "英超",
+      "kickoff": "2026-12-05 23:00:00",
+      "matchNo": "周六012",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.36,
+        "draw": 4.2,
+        "lose": 6.05
+      }
+    },
+    {
+      "id": "2043260-had",
+      "groupId": "2043260",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "曼联 vs 考文垂",
+      "league": "英超",
+      "kickoff": "2026-12-05 23:00:00",
+      "matchNo": "周六013",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.38,
+        "draw": 4.4,
+        "lose": 5.35
+      }
+    },
+    {
+      "id": "2043261-had",
+      "groupId": "2043261",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "伯恩茅斯 vs 赫尔城",
+      "league": "英超",
+      "kickoff": "2026-12-05 23:00:00",
+      "matchNo": "周六014",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.2,
+        "draw": 5.25,
+        "lose": 8.75
+      }
+    },
+    {
+      "id": "2043262-had",
+      "groupId": "2043262",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "维拉 vs 水晶宫",
+      "league": "英超",
+      "kickoff": "2026-12-05 23:00:00",
+      "matchNo": "周六015",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.52,
+        "draw": 3.9,
+        "lose": 4.45
+      }
+    },
+    {
       "id": "2043264-had",
       "groupId": "2043264",
       "poolType": "had",
@@ -197,7 +282,7 @@
       "kickoff": "2026-12-06 01:30:00",
       "matchNo": "周六018",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 1.86,
         "draw": 3.8,
@@ -273,6 +358,23 @@
       }
     },
     {
+      "id": "2043270-had",
+      "groupId": "2043270",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "布伦特 vs 曼城",
+      "league": "英超",
+      "kickoff": "2026-12-06 04:00:00",
+      "matchNo": "周六023",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.3,
+        "draw": 3.7,
+        "lose": 1.77
+      }
+    },
+    {
       "id": "2043271-had",
       "groupId": "2043271",
       "poolType": "had",
@@ -324,6 +426,23 @@
       }
     },
     {
+      "id": "2043274-had",
+      "groupId": "2043274",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "町田泽维 vs 冈山绿雉",
+      "league": "日职",
+      "kickoff": "2026-12-06 15:00:00",
+      "matchNo": "周日004",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.59,
+        "draw": 3.4,
+        "lose": 4.65
+      }
+    },
+    {
       "id": "2043275-had",
       "groupId": "2043275",
       "poolType": "had",
@@ -358,6 +477,23 @@
       }
     },
     {
+      "id": "2043277-had",
+      "groupId": "2043277",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "伯恩利 vs 普雷斯顿",
+      "league": "英冠",
+      "kickoff": "2026-12-06 20:00:00",
+      "matchNo": "周日007",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.53,
+        "draw": 3.75,
+        "lose": 4.56
+      }
+    },
+    {
       "id": "2043278-had",
       "groupId": "2043278",
       "poolType": "had",
@@ -389,6 +525,40 @@
         "win": 4.75,
         "draw": 4.35,
         "lose": 1.43
+      }
+    },
+    {
+      "id": "2043280-had",
+      "groupId": "2043280",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "埃弗顿 vs 富勒姆",
+      "league": "英超",
+      "kickoff": "2026-12-06 22:00:00",
+      "matchNo": "周日010",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.17,
+        "draw": 3,
+        "lose": 2.9
+      }
+    },
+    {
+      "id": "2043281-had",
+      "groupId": "2043281",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "纽卡斯尔 vs 桑德兰",
+      "league": "英超",
+      "kickoff": "2026-12-06 22:00:00",
+      "matchNo": "周日011",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.65,
+        "draw": 3.35,
+        "lose": 4.25
       }
     },
     {
@@ -460,6 +630,23 @@
       }
     },
     {
+      "id": "2043286-had",
+      "groupId": "2043286",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "热刺 vs 阿森纳",
+      "league": "英超",
+      "kickoff": "2026-12-07 00:30:00",
+      "matchNo": "周日016",
+      "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 3.82,
+        "draw": 3.3,
+        "lose": 1.74
+      }
+    },
+    {
       "id": "2043287-had",
       "groupId": "2043287",
       "poolType": "had",
@@ -474,6 +661,40 @@
         "win": 3.4,
         "draw": 3.9,
         "lose": 1.7
+      }
+    },
+    {
+      "id": "2043288-had",
+      "groupId": "2043288",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "尤文图斯 vs 乌迪内斯",
+      "league": "意甲",
+      "kickoff": "2026-12-07 01:00:00",
+      "matchNo": "周日018",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.29,
+        "draw": 4.5,
+        "lose": 7.05
+      }
+    },
+    {
+      "id": "2043289-had",
+      "groupId": "2043289",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "格雷米奥 vs 帕梅拉斯",
+      "league": "巴西杯",
+      "kickoff": "2026-12-07 03:00:00",
+      "matchNo": "周日019",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 5.75,
+        "draw": 3.65,
+        "lose": 1.45
       }
     },
     {
@@ -508,6 +729,91 @@
         "win": 1.45,
         "draw": 4.1,
         "lose": 4.85
+      }
+    },
+    {
+      "id": "2043293-had",
+      "groupId": "2043293",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "威尼斯 vs 萨索洛",
+      "league": "意甲",
+      "kickoff": "2026-12-08 01:30:00",
+      "matchNo": "周一001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.02,
+        "draw": 3.35,
+        "lose": 2.9
+      }
+    },
+    {
+      "id": "2043294-had",
+      "groupId": "2043294",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "佛罗伦萨 vs 卡利亚里",
+      "league": "意甲",
+      "kickoff": "2026-12-08 03:45:00",
+      "matchNo": "周一002",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.51,
+        "draw": 3.75,
+        "lose": 4.75
+      }
+    },
+    {
+      "id": "2043295-had",
+      "groupId": "2043295",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "罗德兹 vs 兰斯",
+      "league": "法乙",
+      "kickoff": "2026-12-08 03:45:00",
+      "matchNo": "周一003",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.56,
+        "draw": 3.35,
+        "lose": 2.22
+      }
+    },
+    {
+      "id": "2043296-had",
+      "groupId": "2043296",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "塞维利亚 vs 马拉加",
+      "league": "西甲",
+      "kickoff": "2026-12-08 04:00:00",
+      "matchNo": "周一004",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.33,
+        "draw": 4.2,
+        "lose": 6.7
+      }
+    },
+    {
+      "id": "2043297-had",
+      "groupId": "2043297",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "阿尔维卡 vs 摩雷伦斯",
+      "league": "葡超",
+      "kickoff": "2026-12-08 04:15:00",
+      "matchNo": "周一005",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.72,
+        "draw": 3.25,
+        "lose": 4
       }
     },
     {
@@ -1361,5 +1667,5 @@
       }
     }
   ],
-  "fetchedAt": 1796439936238
+  "fetchedAt": 1796440076659
 }
