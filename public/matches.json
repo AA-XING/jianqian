@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043274-had",
-      "groupId": "2043274",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "町田泽维 vs 冈山绿雉",
-      "league": "日职",
-      "kickoff": "2026-12-06 15:00:00",
-      "matchNo": "周日004",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.46,
-        "draw": 3.67,
-        "lose": 5.5
-      }
-    },
-    {
       "id": "2043275-had",
       "groupId": "2043275",
       "poolType": "had",
@@ -29,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.44,
-        "draw": 4.3,
-        "lose": 4.7
+        "win": 1.4,
+        "draw": 4.45,
+        "lose": 4.98
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -46,9 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.09,
-        "draw": 2.9,
-        "lose": 3.16
+        "win": 2.08,
+        "draw": 2.85,
+        "lose": 3.25
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -81,8 +74,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.83,
-        "draw": 3.08,
-        "lose": 3.72
+        "draw": 3,
+        "lose": 3.85
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -97,9 +95,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 5.05,
-        "draw": 4.5,
-        "lose": 1.39
+        "win": 5.3,
+        "draw": 4.65,
+        "lose": 1.36
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -114,9 +117,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.15,
-        "draw": 2.85,
-        "lose": 3.1
+        "win": 2.1,
+        "draw": 2.9,
+        "lose": 3.14
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -131,9 +139,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.59,
-        "draw": 3.45,
-        "lose": 4.55
+        "win": 1.55,
+        "draw": 3.5,
+        "lose": 4.8
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -148,9 +161,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.73,
-        "draw": 3.7,
-        "lose": 3.45
+        "win": 1.65,
+        "draw": 3.85,
+        "lose": 3.65
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -165,9 +183,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4,
-        "draw": 3.5,
-        "lose": 1.66
+        "win": 4.1,
+        "draw": 3.55,
+        "lose": 1.63
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -185,11 +208,6 @@
         "win": 5.4,
         "draw": 4.35,
         "lose": 1.38
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -204,9 +222,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.73,
+        "win": 2.85,
         "draw": 3.05,
-        "lose": 2.25
+        "lose": 2.17
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -221,9 +244,14 @@
       "goalLine": 0,
       "bettingSingle": true,
       "odds": {
-        "win": 3.9,
+        "win": 3.85,
         "draw": 3.35,
-        "lose": 1.71
+        "lose": 1.72
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -238,9 +266,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.52,
-        "draw": 3.95,
-        "lose": 1.66
+        "win": 3.58,
+        "draw": 4,
+        "lose": 1.64
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -272,9 +305,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 6,
+        "win": 5.65,
         "draw": 3.6,
-        "lose": 1.44
+        "lose": 1.46
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -306,9 +344,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.42,
-        "draw": 4.15,
-        "lose": 5.15
+        "win": 1.4,
+        "draw": 4.2,
+        "lose": 5.35
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -397,23 +440,6 @@
       }
     },
     {
-      "id": "2043274-hhad",
-      "groupId": "2043274",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "町田泽维 vs 冈山绿雉",
-      "league": "日职",
-      "kickoff": "2026-12-06 15:00:00",
-      "matchNo": "周日004",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.78,
-        "draw": 2.95,
-        "lose": 2.27
-      }
-    },
-    {
       "id": "2043275-hhad",
       "groupId": "2043275",
       "poolType": "hhad",
@@ -425,9 +451,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.32,
-        "draw": 3.6,
-        "lose": 2.32
+        "win": 2.29,
+        "draw": 3.5,
+        "lose": 2.4
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -442,9 +473,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 4.7,
-        "draw": 3.6,
-        "lose": 1.54
+        "win": 4.62,
+        "draw": 3.55,
+        "lose": 1.56
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -476,9 +512,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.82,
-        "draw": 3.3,
+        "win": 3.9,
+        "draw": 3.24,
         "lose": 1.74
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -493,9 +534,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.43,
+        "win": 2.56,
         "draw": 3.67,
-        "lose": 2.2
+        "lose": 2.1
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -510,9 +556,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 4.92,
-        "draw": 3.65,
-        "lose": 1.51
+        "win": 4.8,
+        "draw": 3.6,
+        "lose": 1.53
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -527,9 +578,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.95,
-        "draw": 3.3,
-        "lose": 2.01
+        "win": 2.91,
+        "draw": 3.25,
+        "lose": 2.05
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -544,9 +600,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.25,
-        "draw": 3.6,
-        "lose": 1.81
+        "win": 3.1,
+        "draw": 3.45,
+        "lose": 1.9
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -561,9 +622,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.89,
+        "win": 1.92,
         "draw": 3.45,
-        "lose": 3.12
+        "lose": 3.04
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -581,11 +647,6 @@
         "win": 2.44,
         "draw": 3.45,
         "lose": 2.28
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -600,9 +661,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.47,
-        "draw": 3.8,
-        "lose": 5.1
+        "win": 1.51,
+        "draw": 3.75,
+        "lose": 4.75
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -617,9 +683,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.82,
-        "draw": 3.43,
-        "lose": 3.35
+        "win": 1.83,
+        "draw": 3.32,
+        "lose": 3.43
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -634,9 +705,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.88,
-        "draw": 3.8,
-        "lose": 2.9
+        "win": 1.92,
+        "draw": 3.7,
+        "lose": 2.87
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -668,9 +744,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.35,
-        "draw": 3.02,
-        "lose": 2.61
+        "win": 2.29,
+        "draw": 2.95,
+        "lose": 2.75
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -720,8 +801,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 2.38,
-        "draw": 3.35,
-        "lose": 2.38
+        "draw": 3.25,
+        "lose": 2.43
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -810,5 +896,5 @@
       }
     }
   ],
-  "fetchedAt": 1796537140010
+  "fetchedAt": 1796544353905
 }
