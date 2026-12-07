@@ -1,157 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043284-had",
-      "groupId": "2043284",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "沙尔克04 vs 多特蒙德",
-      "league": "德甲",
-      "kickoff": "2026-12-06 22:30:00",
-      "matchNo": "周日014",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 5.2,
-        "draw": 4.2,
-        "lose": 1.41
-      }
-    },
-    {
-      "id": "2043285-had",
-      "groupId": "2043285",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "阿马多拉 vs 吉维森特",
-      "league": "葡超",
-      "kickoff": "2026-12-06 23:30:00",
-      "matchNo": "周日015",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.16,
-        "draw": 2.94,
-        "lose": 2.07
-      }
-    },
-    {
-      "id": "2043286-had",
-      "groupId": "2043286",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "热刺 vs 阿森纳",
-      "league": "英超",
-      "kickoff": "2026-12-07 00:30:00",
-      "matchNo": "周日016",
-      "goalLine": 0,
-      "bettingSingle": true,
-      "odds": {
-        "win": 3.85,
-        "draw": 3.28,
-        "lose": 1.74
-      }
-    },
-    {
-      "id": "2043287-had",
-      "groupId": "2043287",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "埃沃斯堡 vs 斯图加特",
-      "league": "德甲",
-      "kickoff": "2026-12-07 00:30:00",
-      "matchNo": "周日017",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.22,
-        "draw": 3.8,
-        "lose": 1.77
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043288-had",
-      "groupId": "2043288",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "尤文图斯 vs 乌迪内斯",
-      "league": "意甲",
-      "kickoff": "2026-12-07 01:00:00",
-      "matchNo": "周日018",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.3,
-        "draw": 4.45,
-        "lose": 6.9
-      }
-    },
-    {
-      "id": "2043289-had",
-      "groupId": "2043289",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "格雷米奥 vs 帕梅拉斯",
-      "league": "巴西杯",
-      "kickoff": "2026-12-07 03:00:00",
-      "matchNo": "周日019",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 6.45,
-        "draw": 3.15,
-        "lose": 1.5
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043291-had",
-      "groupId": "2043291",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "马赛 vs 尼斯",
-      "league": "法甲",
-      "kickoff": "2026-12-07 03:45:00",
-      "matchNo": "周日021",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.82,
-        "draw": 3.38,
-        "lose": 3.4
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043292-had",
-      "groupId": "2043292",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "马竞 vs 贝蒂斯",
-      "league": "西甲",
-      "kickoff": "2026-12-07 04:00:00",
-      "matchNo": "周日022",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.32,
-        "draw": 4.5,
-        "lose": 6.25
-      }
-    },
-    {
       "id": "2043293-had",
       "groupId": "2043293",
       "poolType": "had",
@@ -197,9 +46,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.56,
+        "win": 2.63,
         "draw": 3.35,
-        "lose": 2.22
+        "lose": 2.17
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -214,9 +68,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.33,
-        "draw": 4.2,
-        "lose": 6.7
+        "win": 1.31,
+        "draw": 4.3,
+        "lose": 7
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -234,184 +93,6 @@
         "win": 1.72,
         "draw": 3.25,
         "lose": 4
-      }
-    },
-    {
-      "id": "2043284-hhad",
-      "groupId": "2043284",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "沙尔克04 vs 多特蒙德",
-      "league": "德甲",
-      "kickoff": "2026-12-06 22:30:00",
-      "matchNo": "周日014",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.36,
-        "draw": 3.5,
-        "lose": 2.33
-      }
-    },
-    {
-      "id": "2043285-hhad",
-      "groupId": "2043285",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "阿马多拉 vs 吉维森特",
-      "league": "葡超",
-      "kickoff": "2026-12-06 23:30:00",
-      "matchNo": "周日015",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.57,
-        "draw": 3.54,
-        "lose": 4.55
-      }
-    },
-    {
-      "id": "2043286-hhad",
-      "groupId": "2043286",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "热刺 vs 阿森纳",
-      "league": "英超",
-      "kickoff": "2026-12-07 00:30:00",
-      "matchNo": "周日016",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.83,
-        "draw": 3.25,
-        "lose": 3.5
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043287-hhad",
-      "groupId": "2043287",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "埃沃斯堡 vs 斯图加特",
-      "league": "德甲",
-      "kickoff": "2026-12-07 00:30:00",
-      "matchNo": "周日017",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.76,
-        "draw": 3.95,
-        "lose": 3.15
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043288-hhad",
-      "groupId": "2043288",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "尤文图斯 vs 乌迪内斯",
-      "league": "意甲",
-      "kickoff": "2026-12-07 01:00:00",
-      "matchNo": "周日018",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.1,
-        "draw": 3.3,
-        "lose": 2.78
-      }
-    },
-    {
-      "id": "2043289-hhad",
-      "groupId": "2043289",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "格雷米奥 vs 帕梅拉斯",
-      "league": "巴西杯",
-      "kickoff": "2026-12-07 03:00:00",
-      "matchNo": "周日019",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.2,
-        "draw": 2.88,
-        "lose": 2.96
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043290-hhad",
-      "groupId": "2043290",
-      "poolType": "hhad",
-      "poolLabel": "让-2",
-      "name": "AC米兰 vs 帕尔马",
-      "league": "意甲",
-      "kickoff": "2026-12-07 03:45:00",
-      "matchNo": "周日020",
-      "goalLine": -2,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.7,
-        "draw": 3.7,
-        "lose": 2.01
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043291-hhad",
-      "groupId": "2043291",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "马赛 vs 尼斯",
-      "league": "法甲",
-      "kickoff": "2026-12-07 03:45:00",
-      "matchNo": "周日021",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.48,
-        "draw": 3.75,
-        "lose": 1.71
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043292-hhad",
-      "groupId": "2043292",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "马竞 vs 贝蒂斯",
-      "league": "西甲",
-      "kickoff": "2026-12-07 04:00:00",
-      "matchNo": "周日022",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.2,
-        "draw": 3.12,
-        "lose": 2.75
       }
     },
     {
@@ -460,9 +141,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.49,
-        "draw": 4.1,
-        "lose": 4.45
+        "win": 1.51,
+        "draw": 4,
+        "lose": 4.4
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -477,9 +163,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.15,
-        "draw": 3.27,
-        "lose": 2.71
+        "win": 2.11,
+        "draw": 3.25,
+        "lose": 2.8
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -500,5 +191,5 @@
       }
     }
   ],
-  "fetchedAt": 1796565958408
+  "fetchedAt": 1796601647541
 }
