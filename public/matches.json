@@ -12,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.34,
-        "draw": 3.75,
-        "lose": 2.25
+        "win": 2.22,
+        "draw": 3.78,
+        "lose": 2.36
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -29,9 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.38,
-        "draw": 4.57,
-        "lose": 5.1
+        "win": 1.35,
+        "draw": 4.7,
+        "lose": 5.38
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -46,9 +56,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.81,
-        "draw": 4.05,
-        "lose": 2.94
+        "win": 1.77,
+        "draw": 4.1,
+        "lose": 3.03
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -80,9 +95,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.57,
-        "draw": 3.9,
-        "lose": 1.66
+        "win": 3.6,
+        "draw": 4.1,
+        "lose": 1.62
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -131,9 +151,14 @@
       "goalLine": -2,
       "bettingSingle": false,
       "odds": {
-        "win": 1.94,
+        "win": 1.9,
         "draw": 4.17,
-        "lose": 2.6
+        "lose": 2.68
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -148,9 +173,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.45,
-        "draw": 4.4,
-        "lose": 4.5
+        "win": 1.42,
+        "draw": 4.5,
+        "lose": 4.7
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -165,9 +195,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.15,
-        "draw": 3.65,
-        "lose": 2.5
+        "win": 2.1,
+        "draw": 3.54,
+        "lose": 2.63
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -199,9 +234,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.2,
+        "win": 3.11,
         "draw": 3.96,
-        "lose": 1.74
+        "lose": 1.77
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -233,9 +273,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.9,
+        "win": 1.95,
         "draw": 3.7,
-        "lose": 2.92
+        "lose": 2.81
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -273,5 +318,5 @@
       }
     }
   ],
-  "fetchedAt": 1796688059480
+  "fetchedAt": 1796698842535
 }
