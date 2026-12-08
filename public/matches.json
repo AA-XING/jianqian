@@ -1,101 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043293-had",
-      "groupId": "2043293",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "威尼斯 vs 萨索洛",
-      "league": "意甲",
-      "kickoff": "2026-12-08 01:30:00",
-      "matchNo": "周一001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.18,
-        "draw": 2.9,
-        "lose": 2.98
-      }
-    },
-    {
-      "id": "2043294-had",
-      "groupId": "2043294",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "佛罗伦萨 vs 卡利亚里",
-      "league": "意甲",
-      "kickoff": "2026-12-08 03:45:00",
-      "matchNo": "周一002",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.51,
-        "draw": 3.7,
-        "lose": 4.83
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043295-had",
-      "groupId": "2043295",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "罗德兹 vs 兰斯",
-      "league": "法乙",
-      "kickoff": "2026-12-08 03:45:00",
-      "matchNo": "周一003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.82,
-        "draw": 3.25,
-        "lose": 2.1
-      }
-    },
-    {
-      "id": "2043296-had",
-      "groupId": "2043296",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "塞维利亚 vs 马拉加",
-      "league": "西甲",
-      "kickoff": "2026-12-08 04:00:00",
-      "matchNo": "周一004",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.25,
-        "draw": 4.7,
-        "lose": 7.9
-      }
-    },
-    {
-      "id": "2043297-had",
-      "groupId": "2043297",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "阿尔维卡 vs 摩雷伦斯",
-      "league": "葡超",
-      "kickoff": "2026-12-08 04:15:00",
-      "matchNo": "周一005",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.82,
-        "draw": 2.82,
-        "lose": 4.26
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
       "id": "2043333-had",
       "groupId": "2043333",
       "poolType": "had",
@@ -144,11 +49,6 @@
         "win": 1.81,
         "draw": 4.05,
         "lose": 2.94
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -217,106 +117,6 @@
         "win": 1.84,
         "draw": 4,
         "lose": 2.9
-      }
-    },
-    {
-      "id": "2043293-hhad",
-      "groupId": "2043293",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "威尼斯 vs 萨索洛",
-      "league": "意甲",
-      "kickoff": "2026-12-08 01:30:00",
-      "matchNo": "周一001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.95,
-        "draw": 3.82,
-        "lose": 1.48
-      }
-    },
-    {
-      "id": "2043294-hhad",
-      "groupId": "2043294",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "佛罗伦萨 vs 卡利亚里",
-      "league": "意甲",
-      "kickoff": "2026-12-08 03:45:00",
-      "matchNo": "周一002",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.96,
-        "draw": 3,
-        "lose": 2.14
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
-      "id": "2043295-hhad",
-      "groupId": "2043295",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "罗德兹 vs 兰斯",
-      "league": "法乙",
-      "kickoff": "2026-12-08 03:45:00",
-      "matchNo": "周一003",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.55,
-        "draw": 3.68,
-        "lose": 4.5
-      }
-    },
-    {
-      "id": "2043296-hhad",
-      "groupId": "2043296",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "塞维利亚 vs 马拉加",
-      "league": "西甲",
-      "kickoff": "2026-12-08 04:00:00",
-      "matchNo": "周一004",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.05,
-        "draw": 3.14,
-        "lose": 3
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
-      "id": "2043297-hhad",
-      "groupId": "2043297",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "阿尔维卡 vs 摩雷伦斯",
-      "league": "葡超",
-      "kickoff": "2026-12-08 04:15:00",
-      "matchNo": "周一005",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4,
-        "draw": 3.15,
-        "lose": 1.75
-      },
-      "trend": {
-        "win": null,
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -402,11 +202,6 @@
         "win": 3.2,
         "draw": 3.96,
         "lose": 1.74
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -478,5 +273,5 @@
       }
     }
   ],
-  "fetchedAt": 1796652325129
+  "fetchedAt": 1796688059480
 }
