@@ -1,6 +1,23 @@
 {
   "matches": [
     {
+      "id": "2043360-had",
+      "groupId": "2043360",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "帕梅拉斯 vs 托卢卡",
+      "league": "杯赛",
+      "kickoff": "2026-12-10 01:00:00",
+      "matchNo": "周三001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.94,
+        "draw": 3.1,
+        "lose": 3.32
+      }
+    },
+    {
       "id": "2043342-had",
       "groupId": "2043342",
       "poolType": "had",
@@ -15,11 +32,23 @@
         "win": 2.48,
         "draw": 3.6,
         "lose": 2.18
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043343-had",
+      "groupId": "2043343",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "林肯城 vs 斯托克城",
+      "league": "英冠",
+      "kickoff": "2026-12-10 03:45:00",
+      "matchNo": "周三003",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.08,
+        "draw": 3.1,
+        "lose": 2.03
       }
     },
     {
@@ -37,11 +66,6 @@
         "win": 3.45,
         "draw": 4,
         "lose": 1.67
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -122,11 +146,164 @@
       "kickoff": "2026-12-10 04:00:00",
       "matchNo": "周三009",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 2.4,
         "draw": 3.7,
         "lose": 2.21
+      }
+    },
+    {
+      "id": "2043350-had",
+      "groupId": "2043350",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "南安普敦 vs 伯恩利",
+      "league": "英冠",
+      "kickoff": "2026-12-10 04:00:00",
+      "matchNo": "周三010",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.54,
+        "draw": 3.92,
+        "lose": 4.25
+      }
+    },
+    {
+      "id": "2043351-had",
+      "groupId": "2043351",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "马赛 vs 塞尔塔",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.93,
+        "draw": 3.22,
+        "lose": 3.22
+      }
+    },
+    {
+      "id": "2043352-had",
+      "groupId": "2043352",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "比亚韦 vs 水晶宫",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四002",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.7,
+        "draw": 3.98,
+        "lose": 1.48
+      }
+    },
+    {
+      "id": "2043353-had",
+      "groupId": "2043353",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "安德莱 vs 霍芬海姆",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四003",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.47,
+        "draw": 3.55,
+        "lose": 2.21
+      }
+    },
+    {
+      "id": "2043354-had",
+      "groupId": "2043354",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "阿尔克马 vs 格风暴",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四004",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.25,
+        "draw": 4.9,
+        "lose": 7.4
+      }
+    },
+    {
+      "id": "2043356-had",
+      "groupId": "2043356",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "AC米兰 vs 桑德兰",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四006",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.56,
+        "draw": 3.7,
+        "lose": 4.4
+      }
+    },
+    {
+      "id": "2043357-had",
+      "groupId": "2043357",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "里昂 vs 圣吉联合",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四007",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2,
+        "draw": 3.4,
+        "lose": 2.9
+      }
+    },
+    {
+      "id": "2043358-had",
+      "groupId": "2043358",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "勒沃库森 vs 贝西克塔",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四008",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.36,
+        "draw": 4.55,
+        "lose": 5.45
+      }
+    },
+    {
+      "id": "2043360-hhad",
+      "groupId": "2043360",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "帕梅拉斯 vs 托卢卡",
+      "league": "杯赛",
+      "kickoff": "2026-12-10 01:00:00",
+      "matchNo": "周三001",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.18,
+        "draw": 3.4,
+        "lose": 1.65
       }
     },
     {
@@ -144,11 +321,23 @@
         "win": 1.49,
         "draw": 4.15,
         "lose": 4.4
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043343-hhad",
+      "groupId": "2043343",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "林肯城 vs 斯托克城",
+      "league": "英冠",
+      "kickoff": "2026-12-10 03:45:00",
+      "matchNo": "周三003",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.58,
+        "draw": 3.62,
+        "lose": 4.35
       }
     },
     {
@@ -166,11 +355,6 @@
         "win": 1.88,
         "draw": 3.65,
         "lose": 3
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -222,11 +406,6 @@
         "win": 2.86,
         "draw": 3.65,
         "lose": 1.94
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -262,7 +441,160 @@
         "draw": 4.25,
         "lose": 4.3
       }
+    },
+    {
+      "id": "2043350-hhad",
+      "groupId": "2043350",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "南安普敦 vs 伯恩利",
+      "league": "英冠",
+      "kickoff": "2026-12-10 04:00:00",
+      "matchNo": "周三010",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.59,
+        "draw": 3.55,
+        "lose": 2.12
+      }
+    },
+    {
+      "id": "2043351-hhad",
+      "groupId": "2043351",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "马赛 vs 塞尔塔",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四001",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.05,
+        "draw": 3.6,
+        "lose": 1.63
+      }
+    },
+    {
+      "id": "2043352-hhad",
+      "groupId": "2043352",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "比亚韦 vs 水晶宫",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四002",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.2,
+        "draw": 3.4,
+        "lose": 2.56
+      }
+    },
+    {
+      "id": "2043353-hhad",
+      "groupId": "2043353",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "安德莱 vs 霍芬海姆",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四003",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.49,
+        "draw": 4.2,
+        "lose": 4.35
+      }
+    },
+    {
+      "id": "2043354-hhad",
+      "groupId": "2043354",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "阿尔克马 vs 格风暴",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四004",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.85,
+        "draw": 3.7,
+        "lose": 3.05
+      }
+    },
+    {
+      "id": "2043356-hhad",
+      "groupId": "2043356",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "AC米兰 vs 桑德兰",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四006",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.88,
+        "draw": 3.22,
+        "lose": 2.08
+      }
+    },
+    {
+      "id": "2043357-hhad",
+      "groupId": "2043357",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "里昂 vs 圣吉联合",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四007",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.15,
+        "draw": 3.6,
+        "lose": 1.61
+      }
+    },
+    {
+      "id": "2043358-hhad",
+      "groupId": "2043358",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "勒沃库森 vs 贝西克塔",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四008",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.17,
+        "draw": 3.5,
+        "lose": 2.55
+      }
+    },
+    {
+      "id": "2043359-hhad",
+      "groupId": "2043359",
+      "poolType": "hhad",
+      "poolLabel": "让-2",
+      "name": "伯恩茅斯 vs 比尔森",
+      "league": "欧罗巴",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四009",
+      "goalLine": -2,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.45,
+        "draw": 3.85,
+        "lose": 2.12
+      }
     }
   ],
-  "fetchedAt": 1796785247289
+  "fetchedAt": 1796785542169
 }
