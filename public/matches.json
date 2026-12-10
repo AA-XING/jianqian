@@ -114,9 +114,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.36,
-        "draw": 4.55,
-        "lose": 5.45
+        "win": 1.31,
+        "draw": 4.77,
+        "lose": 6
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -188,6 +193,23 @@
       }
     },
     {
+      "id": "2043355-hhad",
+      "groupId": "2043355",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "弗赖堡 vs 帕纳辛纳",
+      "league": "欧协联",
+      "kickoff": "2026-12-11 01:45:00",
+      "matchNo": "周四005",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.86,
+        "draw": 3.4,
+        "lose": 2.02
+      }
+    },
+    {
       "id": "2043356-hhad",
       "groupId": "2043356",
       "poolType": "hhad",
@@ -233,9 +255,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.17,
+        "win": 2.07,
         "draw": 3.5,
-        "lose": 2.55
+        "lose": 2.7
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -254,7 +281,24 @@
         "draw": 3.85,
         "lose": 2.12
       }
+    },
+    {
+      "id": "2043361-hhad",
+      "groupId": "2043361",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "圣图尔登 vs 阿贾克斯",
+      "league": "欧协联",
+      "kickoff": "2026-12-11 04:00:00",
+      "matchNo": "周四010",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.76,
+        "draw": 3.65,
+        "lose": 3.38
+      }
     }
   ],
-  "fetchedAt": 1796860823376
+  "fetchedAt": 1796871666496
 }
