@@ -83,11 +83,6 @@
         "win": 1.55,
         "draw": 3.72,
         "lose": 4.45
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -139,11 +134,6 @@
         "win": 1.28,
         "draw": 4.95,
         "lose": 6.4
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -161,11 +151,6 @@
         "win": 3.42,
         "draw": 3.6,
         "lose": 1.76
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -336,11 +321,6 @@
         "win": 2.2,
         "draw": 3.33,
         "lose": 2.6
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -392,11 +372,6 @@
         "win": 2.82,
         "draw": 3.35,
         "lose": 2.06
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -448,11 +423,6 @@
         "win": 2,
         "draw": 3.5,
         "lose": 2.83
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -487,11 +457,6 @@
         "win": 1.8,
         "draw": 3.65,
         "lose": 3.23
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -631,5 +596,5 @@
       }
     }
   ],
-  "fetchedAt": 1796882453274
+  "fetchedAt": 1796882748733
 }
