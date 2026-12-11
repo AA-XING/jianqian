@@ -1,28 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043390-had",
-      "groupId": "2043390",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "阿德莱德 vs 麦克阿瑟",
-      "league": "澳超",
-      "kickoff": "2026-12-11 16:40:00",
-      "matchNo": "周五001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.1,
-        "draw": 3.55,
-        "lose": 2.62
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043391-had",
       "groupId": "2043391",
       "poolType": "had",
@@ -34,14 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.99,
-        "draw": 3.25,
-        "lose": 2.01
+        "win": 3.01,
+        "draw": 3.2,
+        "lose": 2.02
       },
       "trend": {
         "win": "up",
-        "draw": null,
-        "lose": "down"
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -56,9 +34,9 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.58,
-        "draw": 4,
-        "lose": 3.9
+        "win": 1.55,
+        "draw": 4.1,
+        "lose": 4
       },
       "trend": {
         "win": "down",
@@ -81,11 +59,6 @@
         "win": 1.91,
         "draw": 3.3,
         "lose": 3.2
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -103,11 +76,6 @@
         "win": 2.87,
         "draw": 3.6,
         "lose": 1.95
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -122,13 +90,13 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.12,
-        "draw": 3.4,
-        "lose": 1.66
+        "win": 4.17,
+        "draw": 3.45,
+        "lose": 1.64
       },
       "trend": {
         "win": "up",
-        "draw": null,
+        "draw": "up",
         "lose": "down"
       }
     },
@@ -144,9 +112,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.62,
-        "draw": 2.98,
+        "win": 2.76,
+        "draw": 2.82,
         "lose": 2.37
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -161,13 +134,13 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.82,
+        "win": 4.05,
         "draw": 3.5,
-        "lose": 1.69
+        "lose": 1.65
       },
       "trend": {
         "win": "up",
-        "draw": "up",
+        "draw": null,
         "lose": "down"
       }
     },
@@ -387,13 +360,13 @@
       "goalLine": 0,
       "bettingSingle": true,
       "odds": {
-        "win": 1.45,
-        "draw": 4.3,
-        "lose": 4.6
+        "win": 1.47,
+        "draw": 4.22,
+        "lose": 4.5
       },
       "trend": {
         "win": "up",
-        "draw": null,
+        "draw": "down",
         "lose": "down"
       }
     },
@@ -548,11 +521,6 @@
         "win": 3.25,
         "draw": 3.58,
         "lose": 1.81
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -675,28 +643,6 @@
       }
     },
     {
-      "id": "2043390-hhad",
-      "groupId": "2043390",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "阿德莱德 vs 麦克阿瑟",
-      "league": "澳超",
-      "kickoff": "2026-12-11 16:40:00",
-      "matchNo": "周五001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.25,
-        "draw": 4,
-        "lose": 1.53
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043391-hhad",
       "groupId": "2043391",
       "poolType": "hhad",
@@ -725,9 +671,9 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.86,
-        "draw": 3.45,
-        "lose": 2
+        "win": 2.83,
+        "draw": 3.35,
+        "lose": 2.05
       },
       "trend": {
         "win": "down",
@@ -767,11 +713,6 @@
         "win": 1.61,
         "draw": 3.9,
         "lose": 3.82
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -786,9 +727,9 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.93,
-        "draw": 3.2,
-        "lose": 3.24
+        "win": 1.95,
+        "draw": 3.1,
+        "lose": 3.3
       },
       "trend": {
         "win": "up",
@@ -808,9 +749,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.43,
-        "draw": 4.05,
-        "lose": 5.2
+        "win": 1.41,
+        "draw": 3.9,
+        "lose": 5.75
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -825,14 +771,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.85,
-        "draw": 3.35,
+        "win": 1.9,
+        "draw": 3.2,
         "lose": 3.33
       },
       "trend": {
         "win": "up",
         "draw": "down",
-        "lose": "down"
+        "lose": null
       }
     },
     {
@@ -1051,9 +997,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.32,
+        "win": 2.38,
         "draw": 3.6,
-        "lose": 2.32
+        "lose": 2.27
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -1207,11 +1158,6 @@
         "win": 1.75,
         "draw": 3.7,
         "lose": 3.36
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -1334,5 +1280,5 @@
       }
     }
   ],
-  "fetchedAt": 1796976336082
+  "fetchedAt": 1796983529391
 }
