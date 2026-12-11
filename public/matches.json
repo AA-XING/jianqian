@@ -1,28 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043391-had",
-      "groupId": "2043391",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "珀斯 vs 墨尔本城",
-      "league": "澳超",
-      "kickoff": "2026-12-11 18:45:00",
-      "matchNo": "周五002",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.01,
-        "draw": 3.2,
-        "lose": 2.02
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043392-had",
       "groupId": "2043392",
       "poolType": "had",
@@ -34,13 +12,13 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.55,
+        "win": 1.52,
         "draw": 4.1,
-        "lose": 4
+        "lose": 4.2
       },
       "trend": {
         "win": "down",
-        "draw": "up",
+        "draw": null,
         "lose": "up"
       }
     },
@@ -56,9 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.91,
+        "win": 1.9,
         "draw": 3.3,
-        "lose": 3.2
+        "lose": 3.22
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -73,9 +56,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.87,
-        "draw": 3.6,
-        "lose": 1.95
+        "win": 2.86,
+        "draw": 3.51,
+        "lose": 1.98
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -90,9 +78,9 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.17,
-        "draw": 3.45,
-        "lose": 1.64
+        "win": 4.25,
+        "draw": 3.5,
+        "lose": 1.62
       },
       "trend": {
         "win": "up",
@@ -112,14 +100,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.76,
-        "draw": 2.82,
-        "lose": 2.37
+        "win": 2.8,
+        "draw": 2.62,
+        "lose": 2.5
       },
       "trend": {
         "win": "up",
         "draw": "down",
-        "lose": null
+        "lose": "up"
       }
     },
     {
@@ -134,14 +122,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.05,
-        "draw": 3.5,
-        "lose": 1.65
+        "win": 4,
+        "draw": 3.48,
+        "lose": 1.66
       },
       "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -363,11 +351,6 @@
         "win": 1.47,
         "draw": 4.22,
         "lose": 4.5
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -519,8 +502,13 @@
       "bettingSingle": true,
       "odds": {
         "win": 3.25,
-        "draw": 3.58,
-        "lose": 1.81
+        "draw": 3.5,
+        "lose": 1.83
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -643,23 +631,6 @@
       }
     },
     {
-      "id": "2043391-hhad",
-      "groupId": "2043391",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "珀斯 vs 墨尔本城",
-      "league": "澳超",
-      "kickoff": "2026-12-11 18:45:00",
-      "matchNo": "周五002",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.57,
-        "draw": 3.75,
-        "lose": 4.25
-      }
-    },
-    {
       "id": "2043392-hhad",
       "groupId": "2043392",
       "poolType": "hhad",
@@ -671,9 +642,9 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.83,
-        "draw": 3.35,
-        "lose": 2.05
+        "win": 2.78,
+        "draw": 3.3,
+        "lose": 2.1
       },
       "trend": {
         "win": "down",
@@ -694,8 +665,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 3.91,
-        "draw": 3.65,
-        "lose": 1.64
+        "draw": 3.6,
+        "lose": 1.65
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -710,9 +686,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.61,
-        "draw": 3.9,
-        "lose": 3.82
+        "win": 1.59,
+        "draw": 3.95,
+        "lose": 3.9
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -727,14 +708,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.95,
-        "draw": 3.1,
+        "win": 1.98,
+        "draw": 3.02,
         "lose": 3.3
       },
       "trend": {
         "win": "up",
         "draw": "down",
-        "lose": "up"
+        "lose": null
       }
     },
     {
@@ -749,13 +730,13 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.41,
-        "draw": 3.9,
-        "lose": 5.75
+        "win": 1.37,
+        "draw": 4.07,
+        "lose": 6.1
       },
       "trend": {
         "win": "down",
-        "draw": "down",
+        "draw": "up",
         "lose": "up"
       }
     },
@@ -771,14 +752,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.9,
-        "draw": 3.2,
-        "lose": 3.33
+        "win": 1.88,
+        "draw": 3.1,
+        "lose": 3.52
       },
       "trend": {
-        "win": "up",
+        "win": "down",
         "draw": "down",
-        "lose": null
+        "lose": "up"
       }
     },
     {
@@ -1000,11 +981,6 @@
         "win": 2.38,
         "draw": 3.6,
         "lose": 2.27
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -1155,9 +1131,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.75,
-        "draw": 3.7,
-        "lose": 3.36
+        "win": 1.71,
+        "draw": 3.75,
+        "lose": 3.48
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -1280,5 +1261,5 @@
       }
     }
   ],
-  "fetchedAt": 1796983529391
+  "fetchedAt": 1796990737970
 }
