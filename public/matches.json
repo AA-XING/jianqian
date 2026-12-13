@@ -1,28 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043425-had",
-      "groupId": "2043425",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "浦和红钻 vs 川崎前锋",
-      "league": "日职",
-      "kickoff": "2026-12-13 14:00:00",
-      "matchNo": "周日003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.97,
-        "draw": 3.35,
-        "lose": 3
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043426-had",
       "groupId": "2043426",
       "poolType": "had",
@@ -37,11 +15,6 @@
         "win": 1.71,
         "draw": 3.56,
         "lose": 3.65
-      },
-      "trend": {
-        "win": null,
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -59,11 +32,6 @@
         "win": 3.2,
         "draw": 3.35,
         "lose": 1.9
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -149,11 +117,6 @@
         "win": 2.9,
         "draw": 2.9,
         "lose": 2.23
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -188,11 +151,6 @@
         "win": 3.32,
         "draw": 3.15,
         "lose": 1.92
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -244,11 +202,6 @@
         "win": 3.66,
         "draw": 3.6,
         "lose": 1.7
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -334,11 +287,6 @@
         "win": 1.92,
         "draw": 3.3,
         "lose": 3.18
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -427,28 +375,6 @@
       }
     },
     {
-      "id": "2043425-hhad",
-      "groupId": "2043425",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "浦和红钻 vs 川崎前锋",
-      "league": "日职",
-      "kickoff": "2026-12-13 14:00:00",
-      "matchNo": "周日003",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.15,
-        "draw": 3.65,
-        "lose": 1.6
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043426-hhad",
       "groupId": "2043426",
       "poolType": "hhad",
@@ -463,11 +389,6 @@
         "win": 3.18,
         "draw": 3.48,
         "lose": 1.86
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": null
       }
     },
     {
@@ -485,11 +406,6 @@
         "win": 1.66,
         "draw": 3.85,
         "lose": 3.6
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -541,11 +457,6 @@
         "win": 2.6,
         "draw": 3.12,
         "lose": 2.3
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -580,11 +491,6 @@
         "win": 1.47,
         "draw": 3.85,
         "lose": 5.05
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -619,11 +525,6 @@
         "win": 1.66,
         "draw": 3.48,
         "lose": 4
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -675,11 +576,6 @@
         "win": 1.87,
         "draw": 3.34,
         "lose": 3.28
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -697,11 +593,6 @@
         "win": 1.92,
         "draw": 4.1,
         "lose": 2.67
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -770,11 +661,6 @@
         "win": 3.92,
         "draw": 3.65,
         "lose": 1.64
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -863,5 +749,5 @@
       }
     }
   ],
-  "fetchedAt": 1797141660225
+  "fetchedAt": 1797141937728
 }
