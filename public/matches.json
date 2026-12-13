@@ -78,7 +78,7 @@
       "kickoff": "2026-12-13 19:30:00",
       "matchNo": "周日005",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 3.25,
         "draw": 3.4,
@@ -236,11 +236,6 @@
         "win": 2.53,
         "draw": 3.55,
         "lose": 2.16
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -321,7 +316,7 @@
       "kickoff": "2026-12-14 03:45:00",
       "matchNo": "周日019",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 2.06,
         "draw": 3.25,
@@ -564,11 +559,6 @@
         "win": 2.49,
         "draw": 3.3,
         "lose": 2.3
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -671,11 +661,6 @@
         "win": 1.5,
         "draw": 4.1,
         "lose": 4.36
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -866,5 +851,5 @@
       }
     }
   ],
-  "fetchedAt": 1797130875393
+  "fetchedAt": 1797131116069
 }
