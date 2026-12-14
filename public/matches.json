@@ -32,11 +32,6 @@
         "win": 1.21,
         "draw": 5.15,
         "lose": 8.4
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -51,9 +46,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.8,
-        "draw": 3.35,
-        "lose": 1.73
+        "win": 3.9,
+        "draw": 3.4,
+        "lose": 1.7
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -68,12 +68,12 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.32,
-        "draw": 3.32,
-        "lose": 1.65
+        "win": 4.1,
+        "draw": 3.25,
+        "lose": 1.7
       },
       "trend": {
-        "win": null,
+        "win": "down",
         "draw": "down",
         "lose": "up"
       }
@@ -91,8 +91,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 2.42,
-        "draw": 2.9,
-        "lose": 2.62
+        "draw": 2.82,
+        "lose": 2.69
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -113,6 +118,23 @@
       }
     },
     {
+      "id": "2043487-had",
+      "groupId": "2043487",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "阿德莱德 vs 布里斯班",
+      "league": "澳超",
+      "kickoff": "2026-12-15 16:30:00",
+      "matchNo": "周二001",
+      "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 1.92,
+        "draw": 3.62,
+        "lose": 2.92
+      }
+    },
+    {
       "id": "2043443-hhad",
       "groupId": "2043443",
       "poolType": "hhad",
@@ -124,9 +146,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.49,
-        "draw": 4,
+        "win": 2.55,
+        "draw": 3.85,
         "lose": 2.05
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -144,11 +171,6 @@
         "win": 1.83,
         "draw": 3.5,
         "lose": 3.25
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -163,9 +185,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.81,
-        "draw": 3.35,
-        "lose": 3.47
+        "win": 1.86,
+        "draw": 3.3,
+        "lose": 3.35
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -180,9 +207,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.92,
+        "win": 1.87,
         "draw": 3.3,
-        "lose": 3.17
+        "lose": 3.32
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -197,9 +229,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.35,
-        "draw": 4.16,
-        "lose": 6.3
+        "win": 1.33,
+        "draw": 4.2,
+        "lose": 6.7
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -217,13 +254,25 @@
         "win": 2,
         "draw": 3.46,
         "lose": 2.85
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043487-hhad",
+      "groupId": "2043487",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "阿德莱德 vs 布里斯班",
+      "league": "澳超",
+      "kickoff": "2026-12-15 16:30:00",
+      "matchNo": "周二001",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.68,
+        "draw": 3.87,
+        "lose": 1.64
       }
     }
   ],
-  "fetchedAt": 1797224456564
+  "fetchedAt": 1797228076044
 }
