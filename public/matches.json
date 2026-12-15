@@ -10,11 +10,101 @@
       "kickoff": "2026-12-15 16:30:00",
       "matchNo": "周二001",
       "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 2.01,
+        "draw": 3.52,
+        "lose": 2.8
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
+      }
+    },
+    {
+      "id": "2043488-had",
+      "groupId": "2043488",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "大阪钢巴 vs 柏太阳神",
+      "league": "日职",
+      "kickoff": "2026-12-16 18:00:00",
+      "matchNo": "周三001",
+      "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.96,
-        "draw": 3.56,
-        "lose": 2.87
+        "win": 3.45,
+        "draw": 3.55,
+        "lose": 1.76
+      }
+    },
+    {
+      "id": "2043489-had",
+      "groupId": "2043489",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "鹿岛鹿角 vs 町田泽维",
+      "league": "日职",
+      "kickoff": "2026-12-16 18:00:00",
+      "matchNo": "周三002",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.25,
+        "draw": 3.08,
+        "lose": 2.7
+      }
+    },
+    {
+      "id": "2043491-had",
+      "groupId": "2043491",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "水晶宫 vs 桑德兰",
+      "league": "英联赛杯",
+      "kickoff": "2026-12-17 03:30:00",
+      "matchNo": "周三004",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.9,
+        "draw": 3.1,
+        "lose": 3.45
+      }
+    },
+    {
+      "id": "2043492-had",
+      "groupId": "2043492",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "利物浦 vs 伯恩茅斯",
+      "league": "英联赛杯",
+      "kickoff": "2026-12-17 04:00:00",
+      "matchNo": "周三005",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.72,
+        "draw": 3.5,
+        "lose": 3.67
+      }
+    },
+    {
+      "id": "2043493-had",
+      "groupId": "2043493",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "那不勒斯 vs 佛罗伦萨",
+      "league": "意大利杯",
+      "kickoff": "2026-12-17 04:00:00",
+      "matchNo": "周三006",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.61,
+        "draw": 3.7,
+        "lose": 4.05
       }
     },
     {
@@ -29,11 +119,101 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.77,
-        "draw": 3.95,
-        "lose": 1.61
+        "win": 3.9,
+        "draw": 4,
+        "lose": 1.58
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
+      }
+    },
+    {
+      "id": "2043488-hhad",
+      "groupId": "2043488",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "大阪钢巴 vs 柏太阳神",
+      "league": "日职",
+      "kickoff": "2026-12-16 18:00:00",
+      "matchNo": "周三001",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.79,
+        "draw": 3.55,
+        "lose": 3.35
+      }
+    },
+    {
+      "id": "2043489-hhad",
+      "groupId": "2043489",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "鹿岛鹿角 vs 町田泽维",
+      "league": "日职",
+      "kickoff": "2026-12-16 18:00:00",
+      "matchNo": "周三002",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 5.15,
+        "draw": 3.85,
+        "lose": 1.46
+      }
+    },
+    {
+      "id": "2043491-hhad",
+      "groupId": "2043491",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "水晶宫 vs 桑德兰",
+      "league": "英联赛杯",
+      "kickoff": "2026-12-17 03:30:00",
+      "matchNo": "周三004",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.93,
+        "draw": 3.5,
+        "lose": 1.67
+      }
+    },
+    {
+      "id": "2043492-hhad",
+      "groupId": "2043492",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "利物浦 vs 伯恩茅斯",
+      "league": "英联赛杯",
+      "kickoff": "2026-12-17 04:00:00",
+      "matchNo": "周三005",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.15,
+        "draw": 3.6,
+        "lose": 1.85
+      }
+    },
+    {
+      "id": "2043493-hhad",
+      "groupId": "2043493",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "那不勒斯 vs 佛罗伦萨",
+      "league": "意大利杯",
+      "kickoff": "2026-12-17 04:00:00",
+      "matchNo": "周三006",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.93,
+        "draw": 3.5,
+        "lose": 1.95
       }
     }
   ],
-  "fetchedAt": 1797303658851
+  "fetchedAt": 1797303922419
 }
