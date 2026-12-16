@@ -15,11 +15,6 @@
         "win": 3.72,
         "draw": 3.78,
         "lose": 1.65
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -88,11 +83,6 @@
         "win": 1.55,
         "draw": 3.67,
         "lose": 4.5
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -110,11 +100,6 @@
         "win": 1.91,
         "draw": 3.4,
         "lose": 3.12
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -132,6 +117,23 @@
         "win": 5.4,
         "draw": 3.85,
         "lose": 1.44
+      }
+    },
+    {
+      "id": "2043490-hhad",
+      "groupId": "2043490",
+      "poolType": "hhad",
+      "poolLabel": "让-2",
+      "name": "巴黎圣曼 vs 马姆洛迪",
+      "league": "杯赛",
+      "kickoff": "2026-12-17 00:00:00",
+      "matchNo": "周三003",
+      "goalLine": -2,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.94,
+        "draw": 3.9,
+        "lose": 2.72
       }
     },
     {
@@ -183,13 +185,25 @@
         "win": 2.85,
         "draw": 3.2,
         "lose": 2.1
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043494-hhad",
+      "groupId": "2043494",
+      "poolType": "hhad",
+      "poolLabel": "让-3",
+      "name": "埃因霍温 vs 维迪斯",
+      "league": "荷兰杯",
+      "kickoff": "2026-12-17 04:00:00",
+      "matchNo": "周三007",
+      "goalLine": -3,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.15,
+        "draw": 4.5,
+        "lose": 2.21
       }
     }
   ],
-  "fetchedAt": 1797390049309
+  "fetchedAt": 1797390342298
 }
