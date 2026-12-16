@@ -1,45 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043488-had",
-      "groupId": "2043488",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "大阪钢巴 vs 柏太阳神",
-      "league": "日职",
-      "kickoff": "2026-12-16 18:00:00",
-      "matchNo": "周三001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.98,
-        "draw": 3.8,
-        "lose": 1.6
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043489-had",
-      "groupId": "2043489",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "鹿岛鹿角 vs 町田泽维",
-      "league": "日职",
-      "kickoff": "2026-12-16 18:00:00",
-      "matchNo": "周三002",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.45,
-        "draw": 3.05,
-        "lose": 2.48
-      }
-    },
-    {
       "id": "2043491-had",
       "groupId": "2043491",
       "poolType": "had",
@@ -52,12 +13,12 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.93,
-        "draw": 2.95,
-        "lose": 3.55
+        "draw": 2.88,
+        "lose": 3.65
       },
       "trend": {
-        "win": "down",
-        "draw": null,
+        "win": null,
+        "draw": "down",
         "lose": "up"
       }
     },
@@ -73,9 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.68,
+        "win": 1.72,
         "draw": 3.58,
-        "lose": 3.77
+        "lose": 3.6
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -90,48 +56,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.47,
-        "draw": 3.9,
-        "lose": 4.95
-      }
-    },
-    {
-      "id": "2043488-hhad",
-      "groupId": "2043488",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "大阪钢巴 vs 柏太阳神",
-      "league": "日职",
-      "kickoff": "2026-12-16 18:00:00",
-      "matchNo": "周三001",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.97,
-        "draw": 3.25,
-        "lose": 3.1
+        "win": 1.45,
+        "draw": 3.95,
+        "lose": 5.1
       },
       "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043489-hhad",
-      "groupId": "2043489",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "鹿岛鹿角 vs 町田泽维",
-      "league": "日职",
-      "kickoff": "2026-12-16 18:00:00",
-      "matchNo": "周三002",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 6,
-        "draw": 3.95,
-        "lose": 1.39
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -146,13 +78,13 @@
       "goalLine": -2,
       "bettingSingle": false,
       "odds": {
-        "win": 1.84,
+        "win": 1.81,
         "draw": 3.85,
-        "lose": 2.97
+        "lose": 3.06
       },
       "trend": {
-        "win": null,
-        "draw": "down",
+        "win": "down",
+        "draw": null,
         "lose": "up"
       }
     },
@@ -169,8 +101,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 4.4,
-        "draw": 3.35,
-        "lose": 1.63
+        "draw": 3.27,
+        "lose": 1.65
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -185,9 +122,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.27,
+        "win": 3.4,
         "draw": 3.38,
-        "lose": 1.86
+        "lose": 1.82
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -203,8 +145,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 2.85,
-        "draw": 3,
-        "lose": 2.2
+        "draw": 2.9,
+        "lose": 2.26
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -222,13 +169,8 @@
         "win": 2.26,
         "draw": 4.4,
         "lose": 2.13
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     }
   ],
-  "fetchedAt": 1797408361431
+  "fetchedAt": 1797415514544
 }
