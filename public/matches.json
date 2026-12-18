@@ -12,14 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.11,
-        "draw": 3.06,
+        "win": 2.18,
+        "draw": 2.93,
         "lose": 2.95
       },
       "trend": {
         "win": "up",
-        "draw": null,
-        "lose": "down"
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -37,11 +37,6 @@
         "win": 1.63,
         "draw": 3.66,
         "lose": 3.95
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -56,9 +51,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.3,
-        "draw": 4.05,
-        "lose": 1.7
+        "win": 3.28,
+        "draw": 3.62,
+        "lose": 1.79
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -124,9 +124,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.39,
-        "draw": 3.85,
+        "win": 1.4,
+        "draw": 3.77,
         "lose": 6.25
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -377,7 +382,7 @@
       "kickoff": "2026-12-20 01:30:00",
       "matchNo": "周六016",
       "goalLine": 0,
-      "bettingSingle": true,
+      "bettingSingle": false,
       "odds": {
         "win": 1.63,
         "draw": 3.75,
@@ -652,12 +657,12 @@
       "bettingSingle": false,
       "odds": {
         "win": 4.75,
-        "draw": 3.7,
-        "lose": 1.52
+        "draw": 3.75,
+        "lose": 1.51
       },
       "trend": {
-        "win": "up",
-        "draw": null,
+        "win": null,
+        "draw": "up",
         "lose": "down"
       }
     },
@@ -676,11 +681,6 @@
         "win": 3.35,
         "draw": 3.12,
         "lose": 1.92
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -695,9 +695,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.84,
-        "draw": 3.32,
-        "lose": 3.4
+        "win": 1.74,
+        "draw": 3.48,
+        "lose": 3.6
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -713,8 +718,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 2.26,
-        "draw": 3.7,
-        "lose": 2.35
+        "draw": 3.6,
+        "lose": 2.39
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -763,14 +773,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.44,
+        "win": 2.47,
         "draw": 3.06,
-        "lose": 2.48
+        "lose": 2.45
       },
       "trend": {
         "win": "up",
-        "draw": "down",
-        "lose": null
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -1284,5 +1294,5 @@
       }
     }
   ],
-  "fetchedAt": 1797595561034
+  "fetchedAt": 1797602737948
 }
