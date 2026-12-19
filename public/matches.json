@@ -1,67 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043566-had",
-      "groupId": "2043566",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "布伦特 vs 纽卡斯尔",
-      "league": "英超",
-      "kickoff": "2026-12-19 20:30:00",
-      "matchNo": "周六006",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.78,
-        "draw": 3.55,
-        "lose": 3.38
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043567-had",
-      "groupId": "2043567",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "伯明翰 vs 西汉姆联",
-      "league": "英冠",
-      "kickoff": "2026-12-19 20:30:00",
-      "matchNo": "周六007",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.55,
-        "draw": 2.95,
-        "lose": 2.45
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043568-had",
-      "groupId": "2043568",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "塞维利亚 vs 桑坦德",
-      "league": "西甲",
-      "kickoff": "2026-12-19 21:00:00",
-      "matchNo": "周六008",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.27,
-        "draw": 4.9,
-        "lose": 6.75
-      }
-    },
-    {
       "id": "2043569-had",
       "groupId": "2043569",
       "poolType": "had",
@@ -73,13 +12,13 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.88,
-        "draw": 3.4,
-        "lose": 3.2
+        "win": 2.03,
+        "draw": 3.55,
+        "lose": 2.74
       },
       "trend": {
         "win": "up",
-        "draw": "down",
+        "draw": "up",
         "lose": "down"
       }
     },
@@ -95,14 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.45,
-        "draw": 4.3,
-        "lose": 4.6
+        "win": 1.47,
+        "draw": 4.25,
+        "lose": 4.5
       },
       "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -134,14 +73,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.56,
-        "draw": 3.5,
-        "lose": 4.7
+        "win": 1.6,
+        "draw": 3.42,
+        "lose": 4.5
       },
       "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -173,14 +112,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.6,
-        "draw": 4,
-        "lose": 1.49
+        "win": 4.45,
+        "draw": 3.96,
+        "lose": 1.51
       },
       "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -195,14 +134,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.35,
+        "win": 2.38,
         "draw": 3,
-        "lose": 2.63
+        "lose": 2.59
       },
       "trend": {
-        "win": "down",
+        "win": "up",
         "draw": null,
-        "lose": "up"
+        "lose": "down"
       }
     },
     {
@@ -217,14 +156,14 @@
       "goalLine": 0,
       "bettingSingle": true,
       "odds": {
-        "win": 1.75,
+        "win": 1.73,
         "draw": 3.5,
-        "lose": 3.54
+        "lose": 3.63
       },
       "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -239,14 +178,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.62,
-        "draw": 4.3,
-        "lose": 3.45
+        "win": 1.65,
+        "draw": 4.25,
+        "lose": 3.35
       },
       "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -261,14 +200,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.4,
-        "draw": 3.2,
+        "win": 3.52,
+        "draw": 3.1,
         "lose": 1.88
       },
       "trend": {
         "win": "up",
-        "draw": null,
-        "lose": "down"
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -283,14 +222,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.83,
-        "draw": 3.3,
-        "lose": 3.45
+        "win": 1.85,
+        "draw": 3.2,
+        "lose": 3.49
       },
       "trend": {
         "win": "up",
         "draw": "down",
-        "lose": "down"
+        "lose": "up"
       }
     },
     {
@@ -617,67 +556,6 @@
       }
     },
     {
-      "id": "2043566-hhad",
-      "groupId": "2043566",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "布伦特 vs 纽卡斯尔",
-      "league": "英超",
-      "kickoff": "2026-12-19 20:30:00",
-      "matchNo": "周六006",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.36,
-        "draw": 3.7,
-        "lose": 1.75
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043567-hhad",
-      "groupId": "2043567",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "伯明翰 vs 西汉姆联",
-      "league": "英冠",
-      "kickoff": "2026-12-19 20:30:00",
-      "matchNo": "周六007",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.4,
-        "draw": 4.2,
-        "lose": 5.35
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043568-hhad",
-      "groupId": "2043568",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "塞维利亚 vs 桑坦德",
-      "league": "西甲",
-      "kickoff": "2026-12-19 21:00:00",
-      "matchNo": "周六008",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.06,
-        "draw": 3.25,
-        "lose": 2.9
-      }
-    },
-    {
       "id": "2043569-hhad",
       "groupId": "2043569",
       "poolType": "hhad",
@@ -689,9 +567,9 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.65,
-        "draw": 3.8,
-        "lose": 1.66
+        "win": 3.95,
+        "draw": 4.1,
+        "lose": 1.56
       },
       "trend": {
         "win": "up",
@@ -711,14 +589,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.3,
-        "draw": 3.85,
-        "lose": 2.25
+        "win": 2.34,
+        "draw": 3.9,
+        "lose": 2.2
       },
       "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -736,11 +614,6 @@
         "win": 1.81,
         "draw": 3.85,
         "lose": 3.06
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": null
       }
     },
     {
@@ -755,14 +628,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.35,
-        "draw": 2.85,
-        "lose": 2.04
+        "win": 3.42,
+        "draw": 2.95,
+        "lose": 1.97
       },
       "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -794,14 +667,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.16,
+        "win": 2.12,
         "draw": 3.15,
-        "lose": 2.8
+        "lose": 2.86
       },
       "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -816,14 +689,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.33,
-        "draw": 4.4,
-        "lose": 6.25
+        "win": 1.35,
+        "draw": 4.3,
+        "lose": 6.05
       },
       "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -838,14 +711,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.21,
-        "draw": 3.76,
-        "lose": 1.78
+        "win": 3.19,
+        "draw": 3.7,
+        "lose": 1.8
       },
       "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -860,14 +733,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.75,
-        "draw": 3.85,
-        "lose": 1.94
+        "win": 2.8,
+        "draw": 3.9,
+        "lose": 1.9
       },
       "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -883,11 +756,11 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.7,
-        "draw": 3.35,
-        "lose": 3.95
+        "draw": 3.25,
+        "lose": 4.1
       },
       "trend": {
-        "win": "up",
+        "win": null,
         "draw": "down",
         "lose": "up"
       }
@@ -904,14 +777,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.85,
-        "draw": 3.43,
+        "win": 3.95,
+        "draw": 3.35,
         "lose": 1.7
       },
       "trend": {
         "win": "up",
         "draw": "down",
-        "lose": "down"
+        "lose": null
       }
     },
     {
@@ -1255,5 +1128,5 @@
       }
     }
   ],
-  "fetchedAt": 1797681960376
+  "fetchedAt": 1797689123478
 }
