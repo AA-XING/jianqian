@@ -1,118 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043534-had",
-      "groupId": "2043534",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "尼斯 vs 图卢兹",
-      "league": "法国杯",
-      "kickoff": "2026-12-19 01:00:00",
-      "matchNo": "周五002",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.18,
-        "draw": 2.93,
-        "lose": 2.95
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
-      "id": "2043535-had",
-      "groupId": "2043535",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "纽伦堡 vs 奥斯纳",
-      "league": "德乙",
-      "kickoff": "2026-12-19 01:30:00",
-      "matchNo": "周五003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.63,
-        "draw": 3.66,
-        "lose": 3.95
-      }
-    },
-    {
-      "id": "2043536-had",
-      "groupId": "2043536",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "弗洛西诺 vs 拉齐奥",
-      "league": "意甲",
-      "kickoff": "2026-12-19 01:30:00",
-      "matchNo": "周五004",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.28,
-        "draw": 3.62,
-        "lose": 1.79
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043537-had",
-      "groupId": "2043537",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "格拉夫 vs 赫拉克勒",
-      "league": "荷乙",
-      "kickoff": "2026-12-19 03:00:00",
-      "matchNo": "周五005",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.45,
-        "draw": 4.35,
-        "lose": 1.46
-      }
-    },
-    {
-      "id": "2043538-had",
-      "groupId": "2043538",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "拜仁 vs 不来梅",
-      "league": "德甲",
-      "kickoff": "2026-12-19 03:30:00",
-      "matchNo": "周五006",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.22,
-        "draw": 5.45,
-        "lose": 7.35
-      }
-    },
-    {
-      "id": "2043539-had",
-      "groupId": "2043539",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "西布罗姆 vs 谢菲联",
-      "league": "英冠",
-      "kickoff": "2026-12-19 04:00:00",
-      "matchNo": "周五007",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.98,
-        "draw": 2.7,
-        "lose": 3.8
-      }
-    },
-    {
       "id": "2043540-had",
       "groupId": "2043540",
       "poolType": "had",
@@ -127,11 +15,6 @@
         "win": 1.4,
         "draw": 3.77,
         "lose": 6.25
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -645,123 +528,6 @@
       }
     },
     {
-      "id": "2043534-hhad",
-      "groupId": "2043534",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "尼斯 vs 图卢兹",
-      "league": "法国杯",
-      "kickoff": "2026-12-19 01:00:00",
-      "matchNo": "周五002",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.75,
-        "draw": 3.75,
-        "lose": 1.51
-      },
-      "trend": {
-        "win": null,
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043535-hhad",
-      "groupId": "2043535",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "纽伦堡 vs 奥斯纳",
-      "league": "德乙",
-      "kickoff": "2026-12-19 01:30:00",
-      "matchNo": "周五003",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.35,
-        "draw": 3.12,
-        "lose": 1.92
-      }
-    },
-    {
-      "id": "2043536-hhad",
-      "groupId": "2043536",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "弗洛西诺 vs 拉齐奥",
-      "league": "意甲",
-      "kickoff": "2026-12-19 01:30:00",
-      "matchNo": "周五004",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.74,
-        "draw": 3.48,
-        "lose": 3.6
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043537-hhad",
-      "groupId": "2043537",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "格拉夫 vs 赫拉克勒",
-      "league": "荷乙",
-      "kickoff": "2026-12-19 03:00:00",
-      "matchNo": "周五005",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.26,
-        "draw": 3.6,
-        "lose": 2.39
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043538-hhad",
-      "groupId": "2043538",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "拜仁 vs 不来梅",
-      "league": "德甲",
-      "kickoff": "2026-12-19 03:30:00",
-      "matchNo": "周五006",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.69,
-        "draw": 4.1,
-        "lose": 3.3
-      }
-    },
-    {
-      "id": "2043539-hhad",
-      "groupId": "2043539",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "西布罗姆 vs 谢菲联",
-      "league": "英冠",
-      "kickoff": "2026-12-19 04:00:00",
-      "matchNo": "周五007",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.45,
-        "draw": 3.36,
-        "lose": 1.62
-      }
-    },
-    {
       "id": "2043540-hhad",
       "groupId": "2043540",
       "poolType": "hhad",
@@ -776,11 +542,6 @@
         "win": 2.47,
         "draw": 3.06,
         "lose": 2.45
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -1294,5 +1055,5 @@
       }
     }
   ],
-  "fetchedAt": 1797602737948
+  "fetchedAt": 1797638429803
 }
