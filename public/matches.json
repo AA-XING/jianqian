@@ -83,11 +83,6 @@
         "win": 1.23,
         "draw": 5.05,
         "lose": 7.8
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -122,11 +117,6 @@
         "win": 1.91,
         "draw": 3.12,
         "lose": 3.38
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -144,11 +134,6 @@
         "win": 2.04,
         "draw": 3.22,
         "lose": 2.95
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -200,11 +185,6 @@
         "win": 3.75,
         "draw": 3.35,
         "lose": 1.74
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -268,7 +248,7 @@
       "kickoff": "2026-12-21 03:45:00",
       "matchNo": "周日015",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 2.33,
         "draw": 3.48,
@@ -426,11 +406,6 @@
         "win": 1.82,
         "draw": 3.7,
         "lose": 3.13
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -465,11 +440,6 @@
         "win": 3.86,
         "draw": 3.55,
         "lose": 1.67
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -487,11 +457,6 @@
         "win": 4.2,
         "draw": 3.85,
         "lose": 1.56
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -560,11 +525,6 @@
         "win": 1.8,
         "draw": 3.82,
         "lose": 3.1
-      },
-      "trend": {
-        "win": null,
-        "draw": "up",
-        "lose": "down"
       }
     },
     {
@@ -704,5 +664,5 @@
       }
     }
   ],
-  "fetchedAt": 1797735642974
+  "fetchedAt": 1797735959646
 }
