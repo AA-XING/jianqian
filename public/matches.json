@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043580-had",
-      "groupId": "2043580",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "阿德莱德 vs 纽喷气机",
-      "league": "澳超",
-      "kickoff": "2026-12-20 16:00:00",
-      "matchNo": "周日001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.1,
-        "draw": 3.6,
-        "lose": 2.6
-      }
-    },
-    {
       "id": "2043581-had",
       "groupId": "2043581",
       "poolType": "had",
@@ -29,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.34,
-        "draw": 4.65,
-        "lose": 5.6
+        "win": 1.32,
+        "draw": 4.75,
+        "lose": 5.85
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -97,9 +85,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.23,
-        "draw": 2.94,
-        "lose": 2.85
+        "win": 2.25,
+        "draw": 2.9,
+        "lose": 2.86
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -131,9 +124,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.18,
-        "draw": 3.12,
-        "lose": 2.78
+        "win": 2.1,
+        "draw": 3.2,
+        "lose": 2.85
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -165,9 +163,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.73,
-        "draw": 3.68,
-        "lose": 3.45
+        "win": 1.7,
+        "draw": 3.75,
+        "lose": 3.52
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -216,9 +219,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.75,
-        "draw": 3.8,
-        "lose": 1.64
+        "win": 3.86,
+        "draw": 3.85,
+        "lose": 1.61
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -233,9 +241,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.02,
-        "draw": 3.4,
-        "lose": 2.86
+        "win": 2.1,
+        "draw": 3.3,
+        "lose": 2.78
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -324,23 +337,6 @@
       }
     },
     {
-      "id": "2043580-hhad",
-      "groupId": "2043580",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "阿德莱德 vs 纽喷气机",
-      "league": "澳超",
-      "kickoff": "2026-12-20 16:00:00",
-      "matchNo": "周日001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.95,
-        "draw": 4.15,
-        "lose": 1.55
-      }
-    },
-    {
       "id": "2043581-hhad",
       "groupId": "2043581",
       "poolType": "hhad",
@@ -352,9 +348,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.02,
+        "win": 1.98,
         "draw": 3.8,
-        "lose": 2.62
+        "lose": 2.7
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -454,9 +455,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 4.55,
-        "draw": 3.95,
-        "lose": 1.5
+        "win": 4.35,
+        "draw": 3.9,
+        "lose": 1.53
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -488,9 +494,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.2,
-        "draw": 3.65,
-        "lose": 1.81
+        "win": 3.15,
+        "draw": 3.6,
+        "lose": 1.84
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -506,8 +517,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.83,
-        "draw": 3.25,
-        "lose": 3.5
+        "draw": 3.15,
+        "lose": 3.65
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -539,9 +555,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.95,
+        "win": 1.97,
         "draw": 3.71,
-        "lose": 2.8
+        "lose": 2.76
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -556,9 +577,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.92,
-        "draw": 4.05,
-        "lose": 1.57
+        "win": 4.15,
+        "draw": 4.1,
+        "lose": 1.53
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -664,5 +690,5 @@
       }
     }
   ],
-  "fetchedAt": 1797746735696
+  "fetchedAt": 1797753926757
 }
