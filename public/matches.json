@@ -1,159 +1,90 @@
 {
   "matches": [
     {
-      "id": "2043597-had",
-      "groupId": "2043597",
+      "id": "2043645-had",
+      "groupId": "2043645",
       "poolType": "had",
       "poolLabel": "胜平负",
-      "name": "切尔西 vs 维拉",
-      "league": "英超",
-      "kickoff": "2026-12-22 04:00:00",
-      "matchNo": "周一003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.87,
-        "draw": 3.15,
-        "lose": 3.48
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043598-had",
-      "groupId": "2043598",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "毕尔巴鄂 vs 贝蒂斯",
-      "league": "西甲",
-      "kickoff": "2026-12-22 04:00:00",
-      "matchNo": "周一004",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.81,
-        "draw": 3.01,
-        "lose": 3.93
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
-      "id": "2043599-had",
-      "groupId": "2043599",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "法马利康 vs 波尔图",
+      "name": "布拉加 vs 维塞乌",
       "league": "葡超",
-      "kickoff": "2026-12-22 04:45:00",
-      "matchNo": "周一005",
+      "kickoff": "2026-12-23 02:45:00",
+      "matchNo": "周二001",
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 9.6,
+        "win": 1.27,
         "draw": 4.5,
-        "lose": 1.23
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "up"
+        "lose": 7.7
       }
     },
     {
-      "id": "2043596-hhad",
-      "groupId": "2043596",
+      "id": "2043646-had",
+      "groupId": "2043646",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "国际米兰 vs 拉齐奥",
+      "league": "意超杯",
+      "kickoff": "2026-12-23 04:00:00",
+      "matchNo": "周二002",
+      "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 1.55,
+        "draw": 3.95,
+        "lose": 4.15
+      }
+    },
+    {
+      "id": "2043645-hhad",
+      "groupId": "2043645",
       "poolType": "hhad",
-      "poolLabel": "让2",
-      "name": "里奥阿维 vs 本菲卡",
+      "poolLabel": "让-1",
+      "name": "布拉加 vs 维塞乌",
       "league": "葡超",
-      "kickoff": "2026-12-22 02:45:00",
-      "matchNo": "周一002",
-      "goalLine": 2,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.67,
-        "draw": 3.63,
-        "lose": 1.69
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043597-hhad",
-      "groupId": "2043597",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "切尔西 vs 维拉",
-      "league": "英超",
-      "kickoff": "2026-12-22 04:00:00",
-      "matchNo": "周一003",
+      "kickoff": "2026-12-23 02:45:00",
+      "matchNo": "周二001",
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.8,
-        "draw": 3.61,
-        "lose": 1.67
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
-      "id": "2043598-hhad",
-      "groupId": "2043598",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "毕尔巴鄂 vs 贝蒂斯",
-      "league": "西甲",
-      "kickoff": "2026-12-22 04:00:00",
-      "matchNo": "周一004",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.55,
+        "win": 1.98,
         "draw": 3.45,
-        "lose": 1.76
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
+        "lose": 2.9
       }
     },
     {
-      "id": "2043599-hhad",
-      "groupId": "2043599",
+      "id": "2043646-hhad",
+      "groupId": "2043646",
       "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "法马利康 vs 波尔图",
-      "league": "葡超",
-      "kickoff": "2026-12-22 04:45:00",
-      "matchNo": "周一005",
-      "goalLine": 1,
+      "poolLabel": "让-1",
+      "name": "国际米兰 vs 拉齐奥",
+      "league": "意超杯",
+      "kickoff": "2026-12-23 04:00:00",
+      "matchNo": "周二002",
+      "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.25,
-        "draw": 2.85,
-        "lose": 2.08
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
+        "win": 2.65,
+        "draw": 3.65,
+        "lose": 2.05
+      }
+    },
+    {
+      "id": "2043647-hhad",
+      "groupId": "2043647",
+      "poolType": "hhad",
+      "poolLabel": "让-2",
+      "name": "里斯本 vs 埃斯托里",
+      "league": "葡超",
+      "kickoff": "2026-12-23 04:45:00",
+      "matchNo": "周二003",
+      "goalLine": -2,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.28,
+        "draw": 4.08,
+        "lose": 2.2
       }
     }
   ],
-  "fetchedAt": 1797861918710
+  "fetchedAt": 1797908734800
 }
