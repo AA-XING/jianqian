@@ -12,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.28,
-        "draw": 4.45,
-        "lose": 7.5
+        "win": 1.32,
+        "draw": 4.1,
+        "lose": 7.25
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -27,16 +32,16 @@
       "kickoff": "2026-12-23 04:00:00",
       "matchNo": "周二002",
       "goalLine": 0,
-      "bettingSingle": true,
+      "bettingSingle": false,
       "odds": {
         "win": 1.68,
-        "draw": 3.47,
-        "lose": 3.9
+        "draw": 3.4,
+        "lose": 4
       },
       "trend": {
-        "win": "up",
+        "win": null,
         "draw": "down",
-        "lose": "down"
+        "lose": "up"
       }
     },
     {
@@ -51,9 +56,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.14,
+        "win": 2.26,
         "draw": 3,
-        "lose": 2.95
+        "lose": 2.75
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -68,13 +78,13 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.15,
-        "draw": 3.45,
-        "lose": 1.88
+        "win": 3.1,
+        "draw": 3.54,
+        "lose": 1.87
       },
       "trend": {
-        "win": "up",
-        "draw": null,
+        "win": "down",
+        "draw": "up",
         "lose": "down"
       }
     },
@@ -90,16 +100,16 @@
       "goalLine": -2,
       "bettingSingle": false,
       "odds": {
-        "win": 2.1,
+        "win": 2.13,
         "draw": 3.5,
-        "lose": 2.65
+        "lose": 2.6
       },
       "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     }
   ],
-  "fetchedAt": 1797941158090
+  "fetchedAt": 1797948310788
 }
