@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043700-had",
-      "groupId": "2043700",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "考文垂 vs 切尔西",
-      "league": "英超",
-      "kickoff": "2026-12-27 22:00:00",
-      "matchNo": "周日003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 5.15,
-        "draw": 3.85,
-        "lose": 1.46
-      }
-    },
-    {
       "id": "2043701-had",
       "groupId": "2043701",
       "poolType": "had",
@@ -29,13 +12,13 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.76,
-        "draw": 2.93,
+        "win": 1.78,
+        "draw": 2.88,
         "lose": 4.35
       },
       "trend": {
-        "win": "down",
-        "draw": "up",
+        "win": "up",
+        "draw": "down",
         "lose": null
       }
     },
@@ -51,14 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.8,
-        "draw": 3.45,
+        "win": 1.79,
+        "draw": 3.49,
         "lose": 3.4
       },
       "trend": {
         "win": "down",
-        "draw": null,
-        "lose": "up"
+        "draw": "up",
+        "lose": null
       }
     },
     {
@@ -74,8 +57,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 8.3,
-        "draw": 5.2,
-        "lose": 1.21
+        "draw": 4.7,
+        "lose": 1.24
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -130,23 +118,6 @@
       }
     },
     {
-      "id": "2043700-hhad",
-      "groupId": "2043700",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "考文垂 vs 切尔西",
-      "league": "英超",
-      "kickoff": "2026-12-27 22:00:00",
-      "matchNo": "周日003",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.29,
-        "draw": 3.1,
-        "lose": 2.63
-      }
-    },
-    {
       "id": "2043701-hhad",
       "groupId": "2043701",
       "poolType": "hhad",
@@ -159,13 +130,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 4.05,
-        "draw": 2.97,
-        "lose": 1.8
+        "draw": 3.11,
+        "lose": 1.75
       },
       "trend": {
         "win": null,
-        "draw": "down",
-        "lose": "up"
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -183,11 +154,6 @@
         "win": 3.7,
         "draw": 3.4,
         "lose": 1.74
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -202,9 +168,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.25,
-        "draw": 2.99,
-        "lose": 2.01
+        "win": 3.15,
+        "draw": 2.95,
+        "lose": 2.07
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -276,5 +247,5 @@
       }
     }
   ],
-  "fetchedAt": 1798373135920
+  "fetchedAt": 1798380327534
 }
