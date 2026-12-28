@@ -1,72 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043701-had",
-      "groupId": "2043701",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "圣克拉拉 vs 阿马多拉",
-      "league": "葡超",
-      "kickoff": "2026-12-27 23:30:00",
-      "matchNo": "周日004",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.78,
-        "draw": 2.88,
-        "lose": 4.35
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
-      }
-    },
-    {
-      "id": "2043702-had",
-      "groupId": "2043702",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "曼联 vs 诺丁汉",
-      "league": "英超",
-      "kickoff": "2026-12-28 00:30:00",
-      "matchNo": "周日005",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.79,
-        "draw": 3.49,
-        "lose": 3.4
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": null
-      }
-    },
-    {
-      "id": "2043703-had",
-      "groupId": "2043703",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "水晶宫 vs 阿森纳",
-      "league": "英超",
-      "kickoff": "2026-12-28 03:00:00",
-      "matchNo": "周日006",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 8.3,
-        "draw": 4.7,
-        "lose": 1.24
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
-      }
-    },
-    {
       "id": "2043704-had",
       "groupId": "2043704",
       "poolType": "had",
@@ -113,67 +47,11 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.9,
-        "draw": 3.02,
-        "lose": 3.55
-      }
-    },
-    {
-      "id": "2043701-hhad",
-      "groupId": "2043701",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "圣克拉拉 vs 阿马多拉",
-      "league": "葡超",
-      "kickoff": "2026-12-27 23:30:00",
-      "matchNo": "周日004",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.05,
-        "draw": 3.11,
-        "lose": 1.75
+        "draw": 2.95,
+        "lose": 3.65
       },
       "trend": {
         "win": null,
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043702-hhad",
-      "groupId": "2043702",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "曼联 vs 诺丁汉",
-      "league": "英超",
-      "kickoff": "2026-12-28 00:30:00",
-      "matchNo": "周日005",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.7,
-        "draw": 3.4,
-        "lose": 1.74
-      }
-    },
-    {
-      "id": "2043703-hhad",
-      "groupId": "2043703",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "水晶宫 vs 阿森纳",
-      "league": "英超",
-      "kickoff": "2026-12-28 03:00:00",
-      "matchNo": "周日006",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 3.15,
-        "draw": 2.95,
-        "lose": 2.07
-      },
-      "trend": {
-        "win": "down",
         "draw": "down",
         "lose": "up"
       }
@@ -247,5 +125,5 @@
       }
     }
   ],
-  "fetchedAt": 1798380327534
+  "fetchedAt": 1798416016986
 }
