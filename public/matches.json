@@ -12,9 +12,9 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.67,
-        "draw": 3.53,
-        "lose": 3.88
+        "win": 1.59,
+        "draw": 3.72,
+        "lose": 4.15
       },
       "trend": {
         "win": "down",
@@ -51,9 +51,31 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.9,
-        "draw": 2.95,
+        "win": 1.94,
+        "draw": 2.86,
         "lose": 3.65
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
+      }
+    },
+    {
+      "id": "2043754-had",
+      "groupId": "2043754",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "墨胜利 vs 惠灵顿",
+      "league": "澳超",
+      "kickoff": "2026-12-29 16:45:00",
+      "matchNo": "周二001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.01,
+        "draw": 3.3,
+        "lose": 2.95
       }
     },
     {
@@ -68,13 +90,13 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.11,
+        "win": 2.94,
         "draw": 3.4,
-        "lose": 1.91
+        "lose": 1.98
       },
       "trend": {
         "win": "down",
-        "draw": "down",
+        "draw": null,
         "lose": "up"
       }
     },
@@ -107,9 +129,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 4,
+        "win": 4.25,
         "draw": 3.4,
-        "lose": 1.68
+        "lose": 1.64
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -125,10 +152,32 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.86,
+        "draw": 3.72,
+        "lose": 3
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
+      }
+    },
+    {
+      "id": "2043754-hhad",
+      "groupId": "2043754",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "墨胜利 vs 惠灵顿",
+      "league": "澳超",
+      "kickoff": "2026-12-29 16:45:00",
+      "matchNo": "周二001",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.17,
         "draw": 3.8,
-        "lose": 2.95
+        "lose": 1.57
       }
     }
   ],
-  "fetchedAt": 1798434085368
+  "fetchedAt": 1798437644926
 }
