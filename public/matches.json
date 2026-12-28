@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043704-had",
-      "groupId": "2043704",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "悉尼FC vs 麦克阿瑟",
-      "league": "澳超",
-      "kickoff": "2026-12-28 16:00:00",
-      "matchNo": "周一001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.59,
-        "draw": 3.72,
-        "lose": 4.15
-      }
-    },
-    {
       "id": "2043705-had",
       "groupId": "2043705",
       "poolType": "had",
@@ -29,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.95,
-        "draw": 3.65,
-        "lose": 1.51
+        "win": 5.4,
+        "draw": 3.53,
+        "lose": 1.49
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -47,8 +35,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.94,
-        "draw": 2.86,
-        "lose": 3.65
+        "draw": 2.77,
+        "lose": 3.8
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -69,23 +62,6 @@
       }
     },
     {
-      "id": "2043704-hhad",
-      "groupId": "2043704",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "悉尼FC vs 麦克阿瑟",
-      "league": "澳超",
-      "kickoff": "2026-12-28 16:00:00",
-      "matchNo": "周一001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.94,
-        "draw": 3.4,
-        "lose": 1.98
-      }
-    },
-    {
       "id": "2043705-hhad",
       "groupId": "2043705",
       "poolType": "hhad",
@@ -97,9 +73,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.14,
-        "draw": 3.2,
-        "lose": 2.78
+        "win": 2.22,
+        "draw": 2.88,
+        "lose": 2.93
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -131,9 +112,14 @@
       "goalLine": -2,
       "bettingSingle": false,
       "odds": {
-        "win": 1.86,
-        "draw": 3.72,
-        "lose": 3
+        "win": 1.84,
+        "draw": 3.45,
+        "lose": 3.27
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -154,5 +140,5 @@
       }
     }
   ],
-  "fetchedAt": 1798437934658
+  "fetchedAt": 1798445119083
 }
