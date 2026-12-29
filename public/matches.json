@@ -1,45 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043705-had",
-      "groupId": "2043705",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "马里迪莫 vs 布拉加",
-      "league": "葡超",
-      "kickoff": "2026-12-29 02:00:00",
-      "matchNo": "周一002",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 5.72,
-        "draw": 3.7,
-        "lose": 1.44
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043706-had",
-      "groupId": "2043706",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "吉维森特 vs 阿罗卡",
-      "league": "葡超",
-      "kickoff": "2026-12-29 02:45:00",
-      "matchNo": "周一003",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.97,
-        "draw": 2.77,
-        "lose": 3.7
-      }
-    },
-    {
       "id": "2043754-had",
       "groupId": "2043754",
       "poolType": "had",
@@ -54,67 +15,6 @@
         "win": 2.01,
         "draw": 3.3,
         "lose": 2.95
-      }
-    },
-    {
-      "id": "2043705-hhad",
-      "groupId": "2043705",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "马里迪莫 vs 布拉加",
-      "league": "葡超",
-      "kickoff": "2026-12-29 02:00:00",
-      "matchNo": "周一002",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.32,
-        "draw": 2.96,
-        "lose": 2.7
-      },
-      "trend": {
-        "win": "up",
-        "draw": "up",
-        "lose": "down"
-      }
-    },
-    {
-      "id": "2043706-hhad",
-      "groupId": "2043706",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "吉维森特 vs 阿罗卡",
-      "league": "葡超",
-      "kickoff": "2026-12-29 02:45:00",
-      "matchNo": "周一003",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.4,
-        "draw": 3.5,
-        "lose": 1.6
-      }
-    },
-    {
-      "id": "2043707-hhad",
-      "groupId": "2043707",
-      "poolType": "hhad",
-      "poolLabel": "让-2",
-      "name": "波尔图 vs 葡国民",
-      "league": "葡超",
-      "kickoff": "2026-12-29 04:45:00",
-      "matchNo": "周一004",
-      "goalLine": -2,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.87,
-        "draw": 3.35,
-        "lose": 3.27
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -135,5 +35,5 @@
       }
     }
   ],
-  "fetchedAt": 1798466726905
+  "fetchedAt": 1798502450994
 }
