@@ -15,11 +15,6 @@
         "win": 1.68,
         "draw": 3.48,
         "lose": 3.9
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -51,9 +46,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.1,
-        "draw": 3.75,
-        "lose": 1.59
+        "win": 4.35,
+        "draw": 3.85,
+        "lose": 1.54
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -117,11 +117,16 @@
       "kickoff": "2026-12-31 04:15:00",
       "matchNo": "周三007",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
-        "win": 2.4,
-        "draw": 3.62,
-        "lose": 2.24
+        "win": 2.41,
+        "draw": 3.55,
+        "lose": 2.26
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -142,6 +147,40 @@
       }
     },
     {
+      "id": "2043778-had",
+      "groupId": "2043778",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "埃斯托里 vs 阿尔维卡",
+      "league": "葡超",
+      "kickoff": "2026-12-31 04:15:00",
+      "matchNo": "周三009",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.5,
+        "draw": 3.2,
+        "lose": 2.34
+      }
+    },
+    {
+      "id": "2043779-had",
+      "groupId": "2043779",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "中央海岸 vs 墨尔本城",
+      "league": "澳超",
+      "kickoff": "2026-12-31 16:00:00",
+      "matchNo": "周四001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.3,
+        "draw": 3.7,
+        "lose": 1.57
+      }
+    },
+    {
       "id": "2043770-hhad",
       "groupId": "2043770",
       "poolType": "hhad",
@@ -156,11 +195,6 @@
         "win": 3.18,
         "draw": 3.42,
         "lose": 1.88
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -178,11 +212,6 @@
         "win": 2.36,
         "draw": 3.3,
         "lose": 2.43
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -197,9 +226,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2,
+        "win": 2.08,
         "draw": 3.55,
-        "lose": 2.8
+        "lose": 2.65
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -265,9 +299,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.48,
-        "draw": 4.25,
-        "lose": 4.4
+        "win": 1.45,
+        "draw": 4.35,
+        "lose": 4.55
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -286,7 +325,41 @@
         "draw": 3.5,
         "lose": 2.36
       }
+    },
+    {
+      "id": "2043778-hhad",
+      "groupId": "2043778",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "埃斯托里 vs 阿尔维卡",
+      "league": "葡超",
+      "kickoff": "2026-12-31 04:15:00",
+      "matchNo": "周三009",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.42,
+        "draw": 4,
+        "lose": 5.4
+      }
+    },
+    {
+      "id": "2043779-hhad",
+      "groupId": "2043779",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "中央海岸 vs 墨尔本城",
+      "league": "澳超",
+      "kickoff": "2026-12-31 16:00:00",
+      "matchNo": "周四001",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.02,
+        "draw": 3.42,
+        "lose": 2.85
+      }
     }
   ],
-  "fetchedAt": 1798599639258
+  "fetchedAt": 1798599926753
 }
