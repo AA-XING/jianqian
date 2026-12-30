@@ -66,11 +66,6 @@
         "win": 3.38,
         "draw": 3.27,
         "lose": 1.86
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -88,11 +83,6 @@
         "win": 1.78,
         "draw": 3.42,
         "lose": 3.5
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -110,11 +100,6 @@
         "win": 6.6,
         "draw": 4.35,
         "lose": 1.32
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -132,11 +117,6 @@
         "win": 2.38,
         "draw": 3.25,
         "lose": 2.43
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -171,11 +151,6 @@
         "win": 2.54,
         "draw": 3.09,
         "lose": 2.37
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -210,11 +185,6 @@
         "win": 3.24,
         "draw": 3.25,
         "lose": 1.91
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": null
       }
     },
     {
@@ -249,11 +219,6 @@
         "win": 2.16,
         "draw": 3.3,
         "lose": 2.68
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -271,11 +236,6 @@
         "win": 1.69,
         "draw": 3.6,
         "lose": 3.7
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -293,11 +253,6 @@
         "win": 3.6,
         "draw": 3.37,
         "lose": 1.77
-      },
-      "trend": {
-        "win": "down",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -315,11 +270,6 @@
         "win": 2.68,
         "draw": 3.4,
         "lose": 2.12
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -337,11 +287,6 @@
         "win": 1.41,
         "draw": 4.45,
         "lose": 4.86
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -376,11 +321,6 @@
         "win": 1.43,
         "draw": 3.95,
         "lose": 5.35
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -401,5 +341,5 @@
       }
     }
   ],
-  "fetchedAt": 1798610461756
+  "fetchedAt": 1798610717595
 }
