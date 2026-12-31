@@ -35,6 +35,125 @@
       }
     },
     {
+      "id": "2043827-had",
+      "groupId": "2043827",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "米尔沃尔 vs 伍尔弗",
+      "league": "英冠",
+      "kickoff": "2027-01-01 20:30:00",
+      "matchNo": "周五002",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.15,
+        "draw": 3.2,
+        "lose": 1.97
+      }
+    },
+    {
+      "id": "2043828-had",
+      "groupId": "2043828",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "伯明翰 vs 朴次茅斯",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五003",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.62,
+        "draw": 3.36,
+        "lose": 4.45
+      }
+    },
+    {
+      "id": "2043829-had",
+      "groupId": "2043829",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "沃特福德 vs 女王巡游",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五004",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.75,
+        "draw": 3.2,
+        "lose": 2.16
+      }
+    },
+    {
+      "id": "2043830-had",
+      "groupId": "2043830",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "西布罗姆 vs 斯托克城",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五005",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.96,
+        "draw": 3,
+        "lose": 3.38
+      }
+    },
+    {
+      "id": "2043831-had",
+      "groupId": "2043831",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "雷克斯 vs 博尔顿",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五006",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.73,
+        "draw": 3.35,
+        "lose": 3.8
+      }
+    },
+    {
+      "id": "2043832-had",
+      "groupId": "2043832",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "德比郡 vs 布莱克本",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五007",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.1,
+        "draw": 3.06,
+        "lose": 2.97
+      }
+    },
+    {
+      "id": "2043833-had",
+      "groupId": "2043833",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "伯恩利 vs 谢菲联",
+      "league": "英冠",
+      "kickoff": "2027-01-02 01:30:00",
+      "matchNo": "周五008",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.8,
+        "draw": 3.15,
+        "lose": 2.15
+      }
+    },
+    {
       "id": "2043834-had",
       "groupId": "2043834",
       "poolType": "had",
@@ -66,11 +185,6 @@
         "win": 2.1,
         "draw": 3.4,
         "lose": 2.71
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -88,11 +202,125 @@
         "win": 2.4,
         "draw": 3.55,
         "lose": 2.27
-      },
-      "trend": {
-        "win": null,
-        "draw": "down",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043827-hhad",
+      "groupId": "2043827",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "米尔沃尔 vs 伍尔弗",
+      "league": "英冠",
+      "kickoff": "2027-01-01 20:30:00",
+      "matchNo": "周五002",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.63,
+        "draw": 3.72,
+        "lose": 3.9
+      }
+    },
+    {
+      "id": "2043828-hhad",
+      "groupId": "2043828",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "伯明翰 vs 朴次茅斯",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五003",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3,
+        "draw": 3.32,
+        "lose": 1.98
+      }
+    },
+    {
+      "id": "2043829-hhad",
+      "groupId": "2043829",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "沃特福德 vs 女王巡游",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五004",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.5,
+        "draw": 4,
+        "lose": 4.5
+      }
+    },
+    {
+      "id": "2043830-hhad",
+      "groupId": "2043830",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "西布罗姆 vs 斯托克城",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五005",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.1,
+        "draw": 3.55,
+        "lose": 1.63
+      }
+    },
+    {
+      "id": "2043831-hhad",
+      "groupId": "2043831",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "雷克斯 vs 博尔顿",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五006",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.3,
+        "draw": 3.45,
+        "lose": 1.83
+      }
+    },
+    {
+      "id": "2043832-hhad",
+      "groupId": "2043832",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "德比郡 vs 布莱克本",
+      "league": "英冠",
+      "kickoff": "2027-01-01 23:00:00",
+      "matchNo": "周五007",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.45,
+        "draw": 3.72,
+        "lose": 1.55
+      }
+    },
+    {
+      "id": "2043833-hhad",
+      "groupId": "2043833",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "伯恩利 vs 谢菲联",
+      "league": "英冠",
+      "kickoff": "2027-01-02 01:30:00",
+      "matchNo": "周五008",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.52,
+        "draw": 3.9,
+        "lose": 4.45
       }
     },
     {
@@ -113,5 +341,5 @@
       }
     }
   ],
-  "fetchedAt": 1798693257364
+  "fetchedAt": 1798696881914
 }
