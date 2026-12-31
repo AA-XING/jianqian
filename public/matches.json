@@ -15,11 +15,6 @@
         "win": 4.47,
         "draw": 3.7,
         "lose": 1.55
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -71,11 +66,6 @@
         "win": 2.06,
         "draw": 3.4,
         "lose": 2.78
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -113,5 +103,5 @@
       }
     }
   ],
-  "fetchedAt": 1798686072969
+  "fetchedAt": 1798686330700
 }
