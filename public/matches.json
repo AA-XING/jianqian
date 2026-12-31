@@ -12,9 +12,48 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 4.3,
+        "win": 4.47,
         "draw": 3.7,
-        "lose": 1.57
+        "lose": 1.55
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
+      }
+    },
+    {
+      "id": "2043826-had",
+      "groupId": "2043826",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "西悉尼 vs 麦克阿瑟",
+      "league": "澳超",
+      "kickoff": "2027-01-01 16:00:00",
+      "matchNo": "周五001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.47,
+        "draw": 4.27,
+        "lose": 4.45
+      }
+    },
+    {
+      "id": "2043834-had",
+      "groupId": "2043834",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "利兹联 vs 埃弗顿",
+      "league": "英超",
+      "kickoff": "2027-01-02 04:00:00",
+      "matchNo": "周五009",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.68,
+        "draw": 3.25,
+        "lose": 4.25
       }
     },
     {
@@ -29,11 +68,50 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.02,
-        "draw": 3.42,
-        "lose": 2.85
+        "win": 2.06,
+        "draw": 3.4,
+        "lose": 2.78
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
+      }
+    },
+    {
+      "id": "2043826-hhad",
+      "groupId": "2043826",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "西悉尼 vs 麦克阿瑟",
+      "league": "澳超",
+      "kickoff": "2027-01-01 16:00:00",
+      "matchNo": "周五001",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.4,
+        "draw": 3.65,
+        "lose": 2.23
+      }
+    },
+    {
+      "id": "2043834-hhad",
+      "groupId": "2043834",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "利兹联 vs 埃弗顿",
+      "league": "英超",
+      "kickoff": "2027-01-02 04:00:00",
+      "matchNo": "周五009",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.35,
+        "draw": 3.25,
+        "lose": 1.88
       }
     }
   ],
-  "fetchedAt": 1798675260417
+  "fetchedAt": 1798686072969
 }
