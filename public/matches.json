@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043779-had",
-      "groupId": "2043779",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "中央海岸 vs 墨尔本城",
-      "league": "澳超",
-      "kickoff": "2026-12-31 16:00:00",
-      "matchNo": "周四001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 4.47,
-        "draw": 3.7,
-        "lose": 1.55
-      }
-    },
-    {
       "id": "2043826-had",
       "groupId": "2043826",
       "poolType": "had",
@@ -168,23 +151,6 @@
         "win": 1.68,
         "draw": 3.25,
         "lose": 4.25
-      }
-    },
-    {
-      "id": "2043779-hhad",
-      "groupId": "2043779",
-      "poolType": "hhad",
-      "poolLabel": "让1",
-      "name": "中央海岸 vs 墨尔本城",
-      "league": "澳超",
-      "kickoff": "2026-12-31 16:00:00",
-      "matchNo": "周四001",
-      "goalLine": 1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.1,
-        "draw": 3.4,
-        "lose": 2.71
       }
     },
     {
@@ -341,5 +307,5 @@
       }
     }
   ],
-  "fetchedAt": 1798697138724
+  "fetchedAt": 1798704314460
 }
