@@ -1,23 +1,6 @@
 {
   "matches": [
     {
-      "id": "2043826-had",
-      "groupId": "2043826",
-      "poolType": "had",
-      "poolLabel": "胜平负",
-      "name": "西悉尼 vs 麦克阿瑟",
-      "league": "澳超",
-      "kickoff": "2027-01-01 16:00:00",
-      "matchNo": "周五001",
-      "goalLine": 0,
-      "bettingSingle": false,
-      "odds": {
-        "win": 1.47,
-        "draw": 4.27,
-        "lose": 4.45
-      }
-    },
-    {
       "id": "2043827-had",
       "groupId": "2043827",
       "poolType": "had",
@@ -29,9 +12,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 3.3,
-        "draw": 3.25,
-        "lose": 1.89
+        "win": 3.45,
+        "draw": 3.4,
+        "lose": 1.8
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -46,9 +34,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.57,
-        "draw": 3.5,
-        "lose": 4.62
+        "win": 1.5,
+        "draw": 3.7,
+        "lose": 4.95
+      },
+      "trend": {
+        "win": "down",
+        "draw": "up",
+        "lose": "up"
       }
     },
     {
@@ -63,9 +56,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.79,
-        "draw": 3.15,
+        "win": 2.86,
+        "draw": 3.06,
         "lose": 2.16
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": null
       }
     },
     {
@@ -80,9 +78,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.06,
+        "win": 2.1,
         "draw": 2.95,
-        "lose": 3.18
+        "lose": 3.08
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -131,9 +134,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 2.9,
+        "win": 2.97,
         "draw": 3.15,
-        "lose": 2.1
+        "lose": 2.06
+      },
+      "trend": {
+        "win": "up",
+        "draw": null,
+        "lose": "down"
       }
     },
     {
@@ -148,9 +156,14 @@
       "goalLine": 0,
       "bettingSingle": false,
       "odds": {
-        "win": 1.61,
+        "win": 1.58,
         "draw": 3.4,
-        "lose": 4.46
+        "lose": 4.7
+      },
+      "trend": {
+        "win": "down",
+        "draw": null,
+        "lose": "up"
       }
     },
     {
@@ -166,8 +179,13 @@
       "bettingSingle": true,
       "odds": {
         "win": 1.63,
-        "draw": 3.4,
-        "lose": 4.32
+        "draw": 3.32,
+        "lose": 4.45
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -664,23 +682,6 @@
       }
     },
     {
-      "id": "2043826-hhad",
-      "groupId": "2043826",
-      "poolType": "hhad",
-      "poolLabel": "让-1",
-      "name": "西悉尼 vs 麦克阿瑟",
-      "league": "澳超",
-      "kickoff": "2027-01-01 16:00:00",
-      "matchNo": "周五001",
-      "goalLine": -1,
-      "bettingSingle": false,
-      "odds": {
-        "win": 2.4,
-        "draw": 3.55,
-        "lose": 2.27
-      }
-    },
-    {
       "id": "2043827-hhad",
       "groupId": "2043827",
       "poolType": "hhad",
@@ -692,9 +693,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.69,
-        "draw": 3.6,
-        "lose": 3.7
+        "win": 1.74,
+        "draw": 3.42,
+        "lose": 3.67
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -709,9 +715,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 2.92,
-        "draw": 3.25,
-        "lose": 2.05
+        "win": 2.8,
+        "draw": 3.15,
+        "lose": 2.15
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -727,8 +738,13 @@
       "bettingSingle": false,
       "odds": {
         "win": 1.52,
-        "draw": 3.93,
-        "lose": 4.4
+        "draw": 3.8,
+        "lose": 4.57
+      },
+      "trend": {
+        "win": null,
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -743,9 +759,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 4.4,
-        "draw": 3.7,
-        "lose": 1.56
+        "win": 4.58,
+        "draw": 3.8,
+        "lose": 1.52
+      },
+      "trend": {
+        "win": "up",
+        "draw": "up",
+        "lose": "down"
       }
     },
     {
@@ -794,9 +815,14 @@
       "goalLine": 1,
       "bettingSingle": false,
       "odds": {
-        "win": 1.55,
-        "draw": 3.8,
-        "lose": 4.35
+        "win": 1.57,
+        "draw": 3.75,
+        "lose": 4.24
+      },
+      "trend": {
+        "win": "up",
+        "draw": "down",
+        "lose": "down"
       }
     },
     {
@@ -811,9 +837,14 @@
       "goalLine": -1,
       "bettingSingle": false,
       "odds": {
-        "win": 3.16,
-        "draw": 3.2,
-        "lose": 1.96
+        "win": 3.11,
+        "draw": 3.15,
+        "lose": 2
+      },
+      "trend": {
+        "win": "down",
+        "draw": "down",
+        "lose": "up"
       }
     },
     {
@@ -1361,5 +1392,5 @@
       }
     }
   ],
-  "fetchedAt": 1798783509496
+  "fetchedAt": 1798790760915
 }
