@@ -10,7 +10,7 @@
       "kickoff": "2027-01-02 16:40:00",
       "matchNo": "周六001",
       "goalLine": 0,
-      "bettingSingle": false,
+      "bettingSingle": true,
       "odds": {
         "win": 1.63,
         "draw": 3.32,
@@ -32,11 +32,6 @@
         "win": 2.46,
         "draw": 2.74,
         "lose": 2.72
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "up"
       }
     },
     {
@@ -91,6 +86,74 @@
       }
     },
     {
+      "id": "2043848-had",
+      "groupId": "2043848",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "布伦特 vs 水晶宫",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六007",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.46,
+        "draw": 4,
+        "lose": 4.9
+      }
+    },
+    {
+      "id": "2043849-had",
+      "groupId": "2043849",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "桑德兰 vs 赫尔城",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六008",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.84,
+        "draw": 3,
+        "lose": 3.82
+      }
+    },
+    {
+      "id": "2043850-had",
+      "groupId": "2043850",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "利物浦 vs 考文垂",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六009",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.14,
+        "draw": 6.35,
+        "lose": 9.5
+      }
+    },
+    {
+      "id": "2043851-had",
+      "groupId": "2043851",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "诺丁汉 vs 富勒姆",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六010",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.8,
+        "draw": 3.2,
+        "lose": 3.7
+      }
+    },
+    {
       "id": "2043852-had",
       "groupId": "2043852",
       "poolType": "had",
@@ -139,11 +202,23 @@
         "win": 1.31,
         "draw": 5.3,
         "lose": 5.33
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043855-had",
+      "groupId": "2043855",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "伯恩茅斯 vs 维拉",
+      "league": "英超",
+      "kickoff": "2027-01-03 01:30:00",
+      "matchNo": "周六014",
+      "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 2.02,
+        "draw": 3.4,
+        "lose": 2.86
       }
     },
     {
@@ -212,11 +287,6 @@
         "win": 3.45,
         "draw": 3.65,
         "lose": 1.74
-      },
-      "trend": {
-        "win": "up",
-        "draw": null,
-        "lose": "down"
       }
     },
     {
@@ -234,11 +304,6 @@
         "win": 1.56,
         "draw": 3.4,
         "lose": 4.9
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
       }
     },
     {
@@ -307,6 +372,23 @@
         "win": 1.75,
         "draw": 3.55,
         "lose": 3.5
+      }
+    },
+    {
+      "id": "2043867-had",
+      "groupId": "2043867",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "切尔西 vs 纽卡斯尔",
+      "league": "英超",
+      "kickoff": "2027-01-03 22:00:00",
+      "matchNo": "周日004",
+      "goalLine": 0,
+      "bettingSingle": true,
+      "odds": {
+        "win": 1.67,
+        "draw": 3.65,
+        "lose": 3.75
       }
     },
     {
@@ -409,6 +491,23 @@
         "win": 1.67,
         "draw": 3.4,
         "lose": 4.05
+      }
+    },
+    {
+      "id": "2043874-had",
+      "groupId": "2043874",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "曼城 vs 热刺",
+      "league": "英超",
+      "kickoff": "2027-01-04 00:30:00",
+      "matchNo": "周日011",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.48,
+        "draw": 4,
+        "lose": 4.7
       }
     },
     {
@@ -531,6 +630,91 @@
       }
     },
     {
+      "id": "2043882-had",
+      "groupId": "2043882",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "阿纳西 vs 圣埃蒂安",
+      "league": "法乙",
+      "kickoff": "2027-01-05 03:45:00",
+      "matchNo": "周一001",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.85,
+        "draw": 3.7,
+        "lose": 1.51
+      }
+    },
+    {
+      "id": "2043883-had",
+      "groupId": "2043883",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "梅斯 vs 南锡",
+      "league": "法乙",
+      "kickoff": "2027-01-05 03:45:00",
+      "matchNo": "周一002",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.1,
+        "draw": 3.15,
+        "lose": 2.01
+      }
+    },
+    {
+      "id": "2043884-had",
+      "groupId": "2043884",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "兰斯 vs 拉瓦勒",
+      "league": "法乙",
+      "kickoff": "2027-01-05 03:45:00",
+      "matchNo": "周一003",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.55,
+        "draw": 3.55,
+        "lose": 4.7
+      }
+    },
+    {
+      "id": "2043885-had",
+      "groupId": "2043885",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "贝蒂斯 vs 阿拉维斯",
+      "league": "西甲",
+      "kickoff": "2027-01-05 04:00:00",
+      "matchNo": "周一004",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.53,
+        "draw": 3.85,
+        "lose": 4.45
+      }
+    },
+    {
+      "id": "2043886-had",
+      "groupId": "2043886",
+      "poolType": "had",
+      "poolLabel": "胜平负",
+      "name": "埃斯托里 vs 马里迪莫",
+      "league": "葡超",
+      "kickoff": "2027-01-05 04:15:00",
+      "matchNo": "周一005",
+      "goalLine": 0,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.02,
+        "draw": 3.22,
+        "lose": 3
+      }
+    },
+    {
       "id": "2043842-hhad",
       "groupId": "2043842",
       "poolType": "hhad",
@@ -545,11 +729,6 @@
         "win": 2.95,
         "draw": 3.42,
         "lose": 1.97
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": null
       }
     },
     {
@@ -621,6 +800,91 @@
       }
     },
     {
+      "id": "2043847-hhad",
+      "groupId": "2043847",
+      "poolType": "hhad",
+      "poolLabel": "让-2",
+      "name": "阿森纳 vs 伊普斯",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六006",
+      "goalLine": -2,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.25,
+        "draw": 3.85,
+        "lose": 2.3
+      }
+    },
+    {
+      "id": "2043848-hhad",
+      "groupId": "2043848",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "布伦特 vs 水晶宫",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六007",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.42,
+        "draw": 3.5,
+        "lose": 2.28
+      }
+    },
+    {
+      "id": "2043849-hhad",
+      "groupId": "2043849",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "桑德兰 vs 赫尔城",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六008",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.85,
+        "draw": 3.35,
+        "lose": 1.72
+      }
+    },
+    {
+      "id": "2043850-hhad",
+      "groupId": "2043850",
+      "poolType": "hhad",
+      "poolLabel": "让-2",
+      "name": "利物浦 vs 考文垂",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六009",
+      "goalLine": -2,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.42,
+        "draw": 4.1,
+        "lose": 2.08
+      }
+    },
+    {
+      "id": "2043851-hhad",
+      "groupId": "2043851",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "诺丁汉 vs 富勒姆",
+      "league": "英超",
+      "kickoff": "2027-01-02 23:00:00",
+      "matchNo": "周六010",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3.65,
+        "draw": 3.4,
+        "lose": 1.75
+      }
+    },
+    {
       "id": "2043852-hhad",
       "groupId": "2043852",
       "poolType": "hhad",
@@ -669,11 +933,23 @@
         "win": 1.86,
         "draw": 4.2,
         "lose": 2.75
-      },
-      "trend": {
-        "win": "down",
-        "draw": "up",
-        "lose": "up"
+      }
+    },
+    {
+      "id": "2043855-hhad",
+      "groupId": "2043855",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "伯恩茅斯 vs 维拉",
+      "league": "英超",
+      "kickoff": "2027-01-03 01:30:00",
+      "matchNo": "周六014",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4,
+        "draw": 3.9,
+        "lose": 1.58
       }
     },
     {
@@ -759,11 +1035,6 @@
         "win": 1.83,
         "draw": 3.7,
         "lose": 3.1
-      },
-      "trend": {
-        "win": "up",
-        "draw": "down",
-        "lose": "down"
       }
     },
     {
@@ -781,11 +1052,6 @@
         "win": 2.92,
         "draw": 3.2,
         "lose": 2.07
-      },
-      "trend": {
-        "win": "down",
-        "draw": null,
-        "lose": "up"
       }
     },
     {
@@ -871,6 +1137,23 @@
         "win": 3.25,
         "draw": 3.65,
         "lose": 1.8
+      }
+    },
+    {
+      "id": "2043867-hhad",
+      "groupId": "2043867",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "切尔西 vs 纽卡斯尔",
+      "league": "英超",
+      "kickoff": "2027-01-03 22:00:00",
+      "matchNo": "周日004",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 3,
+        "draw": 3.6,
+        "lose": 1.9
       }
     },
     {
@@ -973,6 +1256,23 @@
         "win": 3.21,
         "draw": 3.35,
         "lose": 1.89
+      }
+    },
+    {
+      "id": "2043874-hhad",
+      "groupId": "2043874",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "曼城 vs 热刺",
+      "league": "英超",
+      "kickoff": "2027-01-04 00:30:00",
+      "matchNo": "周日011",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.53,
+        "draw": 3.45,
+        "lose": 2.2
       }
     },
     {
@@ -1093,7 +1393,92 @@
         "draw": 3.35,
         "lose": 2.27
       }
+    },
+    {
+      "id": "2043882-hhad",
+      "groupId": "2043882",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "阿纳西 vs 圣埃蒂安",
+      "league": "法乙",
+      "kickoff": "2027-01-05 03:45:00",
+      "matchNo": "周一001",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.15,
+        "draw": 3.3,
+        "lose": 2.7
+      }
+    },
+    {
+      "id": "2043883-hhad",
+      "groupId": "2043883",
+      "poolType": "hhad",
+      "poolLabel": "让1",
+      "name": "梅斯 vs 南锡",
+      "league": "法乙",
+      "kickoff": "2027-01-05 03:45:00",
+      "matchNo": "周一002",
+      "goalLine": 1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 1.58,
+        "draw": 3.55,
+        "lose": 4.45
+      }
+    },
+    {
+      "id": "2043884-hhad",
+      "groupId": "2043884",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "兰斯 vs 拉瓦勒",
+      "league": "法乙",
+      "kickoff": "2027-01-05 03:45:00",
+      "matchNo": "周一003",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.88,
+        "draw": 3.3,
+        "lose": 2.05
+      }
+    },
+    {
+      "id": "2043885-hhad",
+      "groupId": "2043885",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "贝蒂斯 vs 阿拉维斯",
+      "league": "西甲",
+      "kickoff": "2027-01-05 04:00:00",
+      "matchNo": "周一004",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 2.65,
+        "draw": 3.5,
+        "lose": 2.1
+      }
+    },
+    {
+      "id": "2043886-hhad",
+      "groupId": "2043886",
+      "poolType": "hhad",
+      "poolLabel": "让-1",
+      "name": "埃斯托里 vs 马里迪莫",
+      "league": "葡超",
+      "kickoff": "2027-01-05 04:15:00",
+      "matchNo": "周一005",
+      "goalLine": -1,
+      "bettingSingle": false,
+      "odds": {
+        "win": 4.3,
+        "draw": 3.7,
+        "lose": 1.57
+      }
     }
   ],
-  "fetchedAt": 1798858860332
+  "fetchedAt": 1798859119088
 }
